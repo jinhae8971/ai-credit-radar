@@ -10,6 +10,20 @@
     },
     {
       "bp_hint": null,
+      "entity": "Anthropic",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTJVWVRnNzJxcHBaek9INWk0YWl2bnRtSGlKTjVPa1U0Y1kwclNpb01TNHVOb3BISFZLZm5xZlZiMmNsbXNfTmNaZHVleVJhbzMyMllhYVhncjRDRUdRTFFzZDdpSHZlNFRpZjJSRUtobU9aVWlqQl9raEdVdDRXUno5VW5qdDJhWE1tWTVFMGxiQ28ydFRlREJSellRSFRLNWdBM2hOVmVSUXZFVWFMb2FsSmxJM0RMS3VQY05GT0c?oc=5",
+      "published": "Fri, 04 Dec 2026 22:36:18 GMT",
+      "title": "Is Oracle in financial trouble? What its record credit default swaps and 8% bond yields mean - Nacionale"
+    },
+    {
+      "bp_hint": null,
+      "entity": "CoreWeave",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNTQ5b19CdzdSbmJOdXY3Q2ZySXVHS2w1UldOUWhMRGI5RVY4WlhMV1ZHbG1STzQzcDFxWEhubDZTWDRnUGtyendkWUs5N09uOERDRnRtZ0tHSUFqMjBHQ3QtUzZsaXowZmtjamZhUVVaclBjVTItZzVhSFBOUFpZc2I3V0RIUTVlTzhVeExPYXU?oc=5",
+      "published": "Fri, 04 Dec 2026 04:15:41 GMT",
+      "title": "CoreWeave $4.35B loan to fund Nvidia GPUs - Briefs Finance"
+    },
+    {
+      "bp_hint": null,
       "entity": "CoreWeave",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MeHlFOG1rVG5QVXBCWGNPcElrR0JnQUxndnJoNmR1cXRDWUppMmNmcm1LTzRsVzVJLXI2OU0xVXBVZlJvSTAtX2dlWURiaGpWbWNNbWxsWnhHb1V5MGVmNTlWTm42bGlNUmd2Y0pLRktUNTZlOFE?oc=5",
       "published": "Mon, 30 Nov 2026 15:55:00 GMT",
@@ -39,6 +53,13 @@
     {
       "bp_hint": null,
       "entity": "Nvidia",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DbEVyRS1yNEVITThQTldOX1ltYWR2RWNBT2dHUC1SWW1KancteVBUbVM1TkktR0dmSF92eWZ3dUVqeUlqQjE2LVZnbWVyVV9ySVRqU2ZPTmE?oc=5",
+      "published": "Wed, 02 Dec 2026 21:46:24 GMT",
+      "title": "Is Google's Rally Getting Ahead of Reality? - Webull"
+    },
+    {
+      "bp_hint": null,
+      "entity": "Nvidia",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVWNJcU9Pd21QbjlPVVV1N3BxWnFveUtuOEFTTGtHc1NjOW84YmdGdnJOMG15WHBNMTl3bDlJdk5qQUVta3R6VmJ6djV0QmFSTDR0RFhPZDRkS1BSZTRyLVhwRk1RYktWT3ZzUVY1T1VDSUthVkZvaFlTN0daUjRrbkFfTk9ucjhtVHgzV1NyYXZIT28?oc=5",
       "published": "Wed, 02 Dec 2026 10:30:00 GMT",
       "title": "Jensen Huang and the founder put: why investors may be mispricing key person risk - Fortune"
@@ -60,29 +81,8 @@
     {
       "bp_hint": null,
       "entity": "OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTJVWVRnNzJxcHBaek9INWk0YWl2bnRtSGlKTjVPa1U0Y1kwclNpb01TNHVOb3BISFZLZm5xZlZiMmNsbXNfTmNaZHVleVJhbzMyMllhYVhncjRDRUdRTFFzZDdpSHZlNFRpZjJSRUtobU9aVWlqQl9raEdVdDRXUno5VW5qdDJhWE1tWTVFMGxiQ28ydFRlREJSellRSFRLNWdBM2hOVmVSUXZFVWFMb2FsSmxJM0RMS3VQY05GT0c?oc=5",
-      "published": "Fri, 04 Dec 2026 22:36:18 GMT",
-      "title": "Is Oracle in financial trouble? What its record credit default swaps and 8% bond yields mean - Nacionale"
-    },
-    {
-      "bp_hint": null,
-      "entity": "OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PUlhKNlFlS3RSZVpYTDdSc2lXbE0wOTFqSk1iSHJzdng3VVlRUUR1ckZkUl9TSkhLTUlLaTJyVF9KV3gtVEkwT0x1U0syMUxvYlYwQg?oc=5",
-      "published": "Sat, 05 Dec 2026 00:09:25 GMT",
-      "title": "OpenAI Revenue Stalls, Nvidia Filing Delay Shakes Confidence in AI Investment - bloomingbit"
-    },
-    {
-      "bp_hint": null,
-      "entity": "OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MeTRVeldia1daWTZ1Q01waUxDVTg4d0F5bVdwMXVRRnhaNFUwcUZ2aV8xSTZsS0g4RHFaTVVhamlWaEZKeGE0MUduSm9LdE1PYU9vcjlicVVTZ3I2RlBrVzRyYS1MSnpveWhXSmxwbWRfVmdDelE?oc=5",
-      "published": "Fri, 04 Dec 2026 16:55:00 GMT",
-      "title": "Oracle Credit Costs Hit Record as OpenAI Revenue Shortfall Rattles Bond Investors - BigGo Finance"
-    },
-    {
-      "bp_hint": null,
-      "entity": "OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWjk4SGhIWW5TVGUtMmgtUEJJT3BIRUpuRG4tVEI4WW4wcC15NEx0YkUtZWUwbTd4LWVwS1dWVXlxUWt2SGxnRUVRSERHUlJRVXRpWWpKTGExZW43NDdjUTFlaVV6RWNIdldnc0NVWUZrLUZCWmo1ajk2ZExOM3BSN01ycnNqN2VLSzFJTXhqN2x6TXA3ME9DcFd6Rk1iYUliUDFUa0Qwd0haRmhuMm1XbEs5MEQ?oc=5",
-      "published": "Fri, 04 Dec 2026 19:46:34 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQS1FmNEl6SmpDa1Fnd0NuVFZESnZnQTduUmhVZ0dYLVJoTGc0UXZLQW82c2poUzhIcEl1ckFlNzZiZVRfR2x6ZkNsYzF5dGJUYUR1WEpjZG5wQ3BTWlhhOUZYWkw1MnRjTnk2QS1ZR19kRHkzN0cyOXQ3WmxBTkVKNjZtU21CZGU5UEg5YzdhclI2NkVoMXU3V0dRTFF2d1VnV1I3UkJ1RlBHRlRHS0VkTUh4NHhocjBzUkE?oc=5",
+      "published": "Fri, 04 Dec 2026 20:27:45 GMT",
       "title": "Oracle Credit Risk Hits Record As Bond Yields Climb Above 8% - Forbes Middle East"
     },
     {
@@ -101,10 +101,10 @@
     },
     {
       "bp_hint": null,
-      "entity": "Oracle",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZG9aM1ZLSC1qVmJGYU55YlZQcFlZLWpxVkw0QTRLX1NVVXcwUGZhRFVBcnczclFMSVdocEMwdS1IWGQ3R1BtYUdibjFZeFBxdDBuaEMyVVRLQXY2bUtqd3p4SzFScjRaamtjRk14QkJDaDh5MnpjUG5DbTN2R3BzdVlrRG9rRko1ODBlc1BwaUZnWml0R2NfWEYyWlFCVDhTUkN2VDV6UUNEQ0podm5SeHhQVlZrcldMUWpCcnBIZ2UxeWg1UE1IRnRKM0xDeWtsUjhxSU8wSVVwNFpCWm1ybS14MlY?oc=5",
-      "published": "Sun, 29 Nov 2026 00:22:00 GMT",
-      "title": "Credit Markets Brand Oracle (NYSE: ORCL) And SpaceX (NASDAQ: SPCX) As Junk Despite Investment-Grade Ratings - Foreign Policy Journal"
+      "entity": "OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcTRwYUFpRHNGVXhwejNqQ0VjSW5LN1NTZTlIVzRONHVyemp6aFhQSkxYVXBQYU1jUUt4UFAzaXJreTZUTHVQemZGT25jUVJUcWEySEZCNHltYjNHdkhUZ3JhWk44UUp2MkQ2WjYwSVJpRFNCbmRRYllsZnczWXY2clhyNFYwX1VrVUFGREhFOURuVjA2bnh5UkxvcG8yZw?oc=5",
+      "published": "Fri, 04 Dec 2026 16:26:11 GMT",
+      "title": "Weak OpenAI Revenue is Dragging Down the Entire AI Trade Today — And Could Delay Wall Street's Next Monster IPO - Yahoo Finance"
     },
     {
       "bp_hint": null,
@@ -112,6 +112,20 @@
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd1lBTm5VZ1g1RTlWamxDUTY5R3E1MXBzTXJHLTAzMGdiQWNoUVY1SWZqdzFjbkxSR2l5V0pRVmVvS3YybGpzU1R1Ny00RFlfMWVaSmlJSnJSSjMxTmpkWGNxVkhvcmc3VnJRVGxSNF9tbzBwRzhpUm5YcDl5Q1lLZzNpQ3hxRHNWbk5KandvcW41MFZyUS04YkdJRmRPNDRvUW80eDFhQzctZ2toRDFNWVR1aFM3aG5fNmxLbnJpV09XQ2JsQTRB?oc=5",
       "published": "Mon, 30 Nov 2026 16:43:00 GMT",
       "title": "Michael Burry Is Almost All Long, but He Wants You to Read This AI Debt Warning First - 24/7 Wall St."
+    },
+    {
+      "bp_hint": null,
+      "entity": "Oracle",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MeTRVeldia1daWTZ1Q01waUxDVTg4d0F5bVdwMXVRRnhaNFUwcUZ2aV8xSTZsS0g4RHFaTVVhamlWaEZKeGE0MUduSm9LdE1PYU9vcjlicVVTZ3I2RlBrVzRyYS1MSnpveWhXSmxwbWRfVmdDelE?oc=5",
+      "published": "Fri, 04 Dec 2026 16:55:00 GMT",
+      "title": "Oracle Credit Costs Hit Record as OpenAI Revenue Shortfall Rattles Bond Investors - BigGo Finance"
+    },
+    {
+      "bp_hint": null,
+      "entity": "Oracle",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUG93aG1wQ1p2eDBnSDc5d01Nd1pIZXVUZkU0MVBQQmczUDlUbmNNeGFnZTFBbTEtTGQwS0U1UEFBek13M3QxMUpQMC1BMWk3NlZSbDZOa2w5UlB0aDJzZC1iRmNMY2VJdlhlY2pzLWFmNmZZbF9STUxjWVJBcnQ4dHNBbFhYN05EZ0RTdFZfTFlEQzI0UXR2V2dKaWxqQQ?oc=5",
+      "published": "Sun, 06 Dec 2026 13:44:08 GMT",
+      "title": "Oracle debt insurance hits record 385bp as OpenAI growth stalls - Dealroom"
     },
     {
       "bp_hint": null,
@@ -133,16 +147,9 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0d1A4MU1nV05jaGNrRmZKMzk3Nmk0akVZQV9Ed3B3WTNMaE5pSWQwWWRqM1lxcTR6dVpkRlZjMnFfR1F5TzNsdVRKNk1kS2M0QlFzVElDY052ZFdCVE50Uy1kWHVIWHgzTTl1ZFQtVlh5dXB1cFE?oc=5",
       "published": "Fri, 04 Dec 2026 15:21:41 GMT",
       "title": "Oracle’s five-year credit default swaps widen to a record 384.87 basis points - Crypto Briefing"
-    },
-    {
-      "bp_hint": null,
-      "entity": "Oracle",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeV9JNi1ES2JTTHlFaUI1Rl9FRE5mcTNfU0k5RWtDZHNIWGZ6ejVkR05DRTdLRWRYTjVBdDNJdkdsNktKR2pqbHhLTHlENFJUdVVUQkdWMFdRNHpIaUtWY3NWbjRmQ0pSV1JqNjc2VTlmbXoxckpXbkZfMFl5RUJXTEJENkQ1bzJabHNDcDJNUHR5Z2dLYlFqMmJfTTdERzVKR3c?oc=5",
-      "published": "Sun, 29 Nov 2026 18:11:09 GMT",
-      "title": "The Fed Has Exposed A $3 Trillion Risk In AI Stocks - Forbes"
     }
   ],
-  "candidates_date": "2026-12-06",
+  "candidates_date": "2026-12-07",
   "entities": [
     {
       "asof": "2026-12-04",
@@ -1523,7 +1530,7 @@
         ],
         [
           "2026-02-13",
-          36.0
+          35.9
         ],
         [
           "2026-02-17",
@@ -4507,7 +4514,7 @@
       "type": "proxy"
     }
   ],
-  "generated_at": "2026-12-06T07:42:46+09:00",
+  "generated_at": "2026-12-07T07:43:04+09:00",
   "macro": {
     "asof": "2026-12-03",
     "bbb_oas_bp": 117.0,
@@ -5557,7 +5564,7 @@
   },
   "measured": [
     {
-      "age_days": 30,
+      "age_days": 31,
       "alert": false,
       "alert_bp": 300.0,
       "baselines": [
@@ -5647,7 +5654,7 @@
       "to_alert": 2.0
     },
     {
-      "age_days": 30,
+      "age_days": 31,
       "alert": false,
       "alert_bp": 1289.0,
       "baselines": [
