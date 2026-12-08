@@ -1,6 +1,13 @@
 {
-  "asof": "2026-12-07",
+  "asof": "2026-12-08",
   "candidates": [
+    {
+      "bp_hint": null,
+      "entity": "Anthropic",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4MTQ2X0F1VVZIYndpX05LT3NBNFY5VXVrRkJGMExPVmozWnJtcloxNWtJVXNqUVdZanlTeGdCRl9IWTBWX1RSNGRhNzBVZHppQlR6VEtOb1Vnb2tMR29JcXMtUXBXT1JINmZiZk1YVFJlcVJqVnc?oc=5",
+      "published": "Tue, 08 Dec 2026 02:26:00 GMT",
+      "title": "2028 AI Accelerator Forecast Cut 25%... 'Ability to Pay' Becomes the Investment Criterion - BigGo Finance"
+    },
     {
       "bp_hint": null,
       "entity": "Anthropic",
@@ -14,6 +21,13 @@
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LM0pXSU11enl0NkktWWZ1cVVrMU43N3J2MjNHczd0UU1yUG96VkJXSklHZ096ZllyLVpEcUdsbXdic1NzME1fT0I0OUVPUHVjb0JpUjlVQzFqQlBlZG5RSlZvR1UwcWhuY1B3?oc=5",
       "published": "Mon, 07 Dec 2026 14:08:44 GMT",
       "title": "Panic Mode - Brownstone Research"
+    },
+    {
+      "bp_hint": null,
+      "entity": "CoreWeave",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYnBBem94WjUzZHZVTkFmX0IwNFpDY0JxQ3hpZ2RuRkNnS3lUSzdhV0xHVVluSjVYQ2VMYmxvaUpqWGgzX1dwbXhqdTNON1UzWHpkbzZpaHF4Qml1RXFNUVdtOW82dmFSdDQ5a2djbkZYX2tHV2FsX1NseFF5VWxSRzBzNXNVZWdvRTBuNDVCSnpZYnc?oc=5",
+      "published": "Wed, 02 Dec 2026 12:36:24 GMT",
+      "title": "Data centre briefing: It all comes down to Nvidia - National Technology News"
     },
     {
       "bp_hint": null,
@@ -39,13 +53,6 @@
     {
       "bp_hint": null,
       "entity": "CoreWeave",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RNENlYlZKd3V5WVlyU2NCX1dibDVIVElpSG85cmRzMGxsSnJUVDFGQ2Y5VWh2TEhCOTJmWC0yeE5BVkNQekZMcWstSkFDNGJybDl6aVpxb3NKQWNRdGt3Qm0wRzZpTHdXNmNkNGdxeW1CalRZdHJB?oc=5",
-      "published": "Tue, 01 Dec 2026 16:54:38 GMT",
-      "title": "SpaceX and CoreWeave turn to structured financing for AI buildouts - Crypto Briefing"
-    },
-    {
-      "bp_hint": null,
-      "entity": "CoreWeave",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQTlTMDdfTDBfUWdkRFF2NDliSXpvak5HUUhaX0xNNWR4QlpqTUlPWTYxNmlfNEFTTUNXdmZmdUc5Y2Z4YTBhbUFDMUwtNXRia2NHRDh5dURqQ09nZmRiY2hMd2xwTnExQ0RudDFXU0JfSUNGY216THEzNWJVQ2l2ZVlCM3hRWXpMME9McHNlSkVOUHM4QUlkYw?oc=5",
       "published": "Wed, 02 Dec 2026 15:41:56 GMT",
       "title": "The One Chart That Should Keep Investors Up At Night (NYSEARCA:SPY) - Seeking Alpha"
@@ -53,9 +60,9 @@
     {
       "bp_hint": null,
       "entity": "Nvidia",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNTQ5b19CdzdSbmJOdXY3Q2ZySXVHS2w1UldOUWhMRGI5RVY4WlhMV1ZHbG1STzQzcDFxWEhubDZTWDRnUGtyendkWUs5N09uOERDRnRtZ0tHSUFqMjBHQ3QtUzZsaXowZmtjamZhUVVaclBjVTItZzVhSFBOUFpZc2I3V0RIUTVlTzhVeExPYXU?oc=5",
-      "published": "Fri, 04 Dec 2026 04:15:41 GMT",
-      "title": "CoreWeave $4.35B loan to fund Nvidia GPUs - Briefs Finance"
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVUU4cVRBOXBHNG9ETm9OQWtNV3RydjhLRXN3ckMtS0NNUkVhbFlhYVp3ck5zblBCajJlWkhpYVhyc3VzQmtiVHFsN3l0b2o1cVRHQjl1QXFzR3h0Ny1SMGtfbGZOYlpfTFM2QlF0VHY1Nmk4Z1JvU1ZTVnRSRHE3T1Z6UHRoY3lwSlFmYmtWU19LaWY1SVRYYllOSmhLcUxlMXpv?oc=5",
+      "published": "Tue, 08 Dec 2026 07:01:36 GMT",
+      "title": "As the Federal Reserve's decision coincides with NVIDIA's rush to file its 10-Q, is the market bracing for a \"Super Wednesday\"? - Moomoo"
     },
     {
       "bp_hint": null,
@@ -74,16 +81,9 @@
     {
       "bp_hint": null,
       "entity": "Nvidia",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tc19Ob2xERkZIdE9kNnV2SC1SdXhJTzl3M1MteXYxZi1JSHJid200ZklIOXpqQmlYUVlKZUk1NHp1UFhtSEdrbU1xMWNudUN2WTZmVVhSQUsxYXh1VW5BVnROQmMwWjUzV21IRDBCU3ByZlY4WEE?oc=5",
-      "published": "Mon, 07 Dec 2026 06:06:00 GMT",
-      "title": "Nvidia Internal Control Flaw Triggers Credit Rating Warning, Rattling Confidence in AI Growth Story - BigGo Finance"
-    },
-    {
-      "bp_hint": null,
-      "entity": "Nvidia",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMmh2Ul93Y3lpTG9UYUd6cUVwb3RISlRUZjVOMS1KU2ZTdHJyR2FmcWlZRmpPSHhPcGMwZ1h6dkZxcEhabVFUR1hSODJ5MW85cThDYWd4N2plSDMySE1MbE16N1ZXdWFXVERHMjZHMXpSeUlXOEVTNlhrbE1KUGZiT3ZRTmVtSTYxd2FOQ0RiZ1dlVnVkREJsRlhtdXNvWC0z?oc=5",
-      "published": "Thu, 03 Dec 2026 16:00:13 GMT",
-      "title": "Oracle’s Credit Default Swap Spreads Hit Record Highs. What It Means for ORCL Stock. - Yahoo Finance"
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SOXJkUHB1Tlh3TmM5MTByZnA5QjVCbURQeGJPSXZ2amVWSmRKdmZaXzNaTWNHbjBRQTRxVFVCdmQyVGJyMGpKZ180b3kybDJKbm12YzBtN1BMSWVUOTR6QlBpdFBtcG9WQUFDX05sNjhXWjllRjB0bTln0gF_QVVfeXFMT3E1R3dhQ1JnSnA5cnJRWVlLbmwyMXVoU1Q0RW42bEhLVUZSRDhsUTRJcGx3VTg3dW9UUTZTUkhoTkhMY1RMMTJzUk5ibDNsbF9sbVlTVEx1Q1Vac3hNd1NjRkpXQnZtTGNrMlcxeGpHSm1ybVZLVWpLUFMzLWp1RQ?oc=5",
+      "published": "Tue, 08 Dec 2026 21:17:10 GMT",
+      "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal - CNBC"
     },
     {
       "bp_hint": null,
@@ -95,16 +95,16 @@
     {
       "bp_hint": null,
       "entity": "OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNzhrblFtcFd2X2NBOTVUQkxFb2lVVnBhakF0aEFvYlN2SF9YYTZsLWhtb1dqdHBVaE55VDNRal9RRWZLWkdJNjNEM29vY0ZmNG1NZW1fd0VKeGhEWC04MzI0YzZSVlROX0VYZ2x1TkZERVc0SjE3N0V4QWhTTEl1SjZDejZWVGZlSVE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdURuZ1Z6el9VejljbWxDR2lNTUpOLXpZUHZla1QxY25fYzhMdmVVOGFTN1RIaEJSMjJHZHFybERFZ19ia1VuQ194dTBhTGIxSl8xbWFJVG5PWFFmNmIwNkpqSDFFN0I3Zk94R0xlMVFKZXllbXAwV2xIb3dtQS0zTEc5X3hHRW9tU2w1YktHWEdLSDBXUURDR0hxQWIwVEhwelRiQi1zRUUwd1YzVFFN?oc=5",
       "published": "Mon, 07 Dec 2026 01:50:00 GMT",
-      "title": "SoftBank Credit Risk Hits Highest Since 2009 on OpenAI Concerns - Yahoo Finance UK"
+      "title": "SoftBank Credit Risk Hits Highest Since 2009 on OpenAI Concerns - Bloomberg.com"
     },
     {
       "bp_hint": null,
       "entity": "OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMkFYQkcxNW9yZ1UtU3V4VmhvNFlZZTBSVFFhSFNzQ3pDSkg0UXhicG0xWk8xR0REX3U1c2p1aUtMN2JXbGJBeUNPY3RQczFrVk52SkpMVGg5emQ3MVlWQUhFTjJ3dnhxeXQ5dEx1ZlpQUFJuU1hGR0VYNHFmMTMtQW9Xa0FaMjlpM3A1U0VsajFlcnFPYnpIeUNIME8?oc=5",
-      "published": "Mon, 07 Dec 2026 02:02:30 GMT",
-      "title": "SoftBank credit risk highest since 2009 amid OpenAI revenue concerns - Crypto Briefing"
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQWVaZDhxdkpVV0Q4eFQ0QVNhOG5CUXotQm83ejNadG9taWFJTjZlWElsREtDQzlyNmdvSm1hZWN0U2ZZaURQT2lrR3AwSzJ5QjRuQmxfTHFmMVNpQkZLOGMtMXRkM2hxODlLenVMRzNqQWRsSUlxZmRFZWotMXZpOFNaajRNNXBENGxxSGRLaFZJMFZSbHJpdzNnbw?oc=5",
+      "published": "Mon, 07 Dec 2026 07:49:00 GMT",
+      "title": "SoftBank's Credit Risk Hits a 17-Year High. Is the OpenAI Bet Souring? - Yahoo Finance"
     },
     {
       "bp_hint": null,
@@ -131,7 +131,7 @@
       "bp_hint": null,
       "entity": "Oracle",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUG93aG1wQ1p2eDBnSDc5d01Nd1pIZXVUZkU0MVBQQmczUDlUbmNNeGFnZTFBbTEtTGQwS0U1UEFBek13M3QxMUpQMC1BMWk3NlZSbDZOa2w5UlB0aDJzZC1iRmNMY2VJdlhlY2pzLWFmNmZZbF9STUxjWVJBcnQ4dHNBbFhYN05EZ0RTdFZfTFlEQzI0UXR2V2dKaWxqQQ?oc=5",
-      "published": "Sun, 06 Dec 2026 13:44:08 GMT",
+      "published": "Sun, 06 Dec 2026 06:41:49 GMT",
       "title": "Oracle debt insurance hits record 385bp as OpenAI growth stalls - Dealroom"
     },
     {
@@ -144,9 +144,9 @@
     {
       "bp_hint": null,
       "entity": "Oracle",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcXZqSzlVYlZjQVVmUHpfT3FMVFZQTzRvaVZyVGpfN0JHVUZ4WkJKNDhtNkszYUNBbWlKWkoyQjhEei1Iam92MDNraWFROE1Hdlcyam5qWTFGeWpvRGxsajFBeU5zMV9GeERpaG95U2xGbkNOcGZCcU50MWhxd0xJaHpvclptVWtrYXNkWmJreE5ENHFyUjkzcmpyX3FlSGxLSkFWSjZnQUloWVVYZVdDTGNGQlgyOFpha3dvRUo4d3UtY28?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMmh2Ul93Y3lpTG9UYUd6cUVwb3RISlRUZjVOMS1KU2ZTdHJyR2FmcWlZRmpPSHhPcGMwZ1h6dkZxcEhabVFUR1hSODJ5MW85cThDYWd4N2plSDMySE1MbE16N1ZXdWFXVERHMjZHMXpSeUlXOEVTNlhrbE1KUGZiT3ZRTmVtSTYxd2FOQ0RiZ1dlVnVkREJsRlhtdXNvWC0z?oc=5",
       "published": "Thu, 03 Dec 2026 16:00:13 GMT",
-      "title": "Oracle’s Credit Default Swap Spreads Hit Record Highs. What It Means for ORCL Stock. - Barchart.com"
+      "title": "Oracle’s Credit Default Swap Spreads Hit Record Highs. What It Means for ORCL Stock. - Yahoo Finance"
     },
     {
       "bp_hint": 384.87,
@@ -156,10 +156,10 @@
       "title": "Oracle’s five-year credit default swaps widen to a record 384.87 basis points - Crypto Briefing"
     }
   ],
-  "candidates_date": "2026-12-08",
+  "candidates_date": "2026-12-09",
   "entities": [
     {
-      "asof": "2026-12-07",
+      "asof": "2026-12-08",
       "basket": {
         "ORCL": 1.0
       },
@@ -216,13 +216,9 @@
         "ytd_high": 298.0,
         "ytd_low": 145.0
       },
-      "csi": 96.4,
-      "csi_5d": 97.5,
+      "csi": 96.5,
+      "csi_5d": 96.6,
       "csi_hist": [
-        [
-          "2025-11-24",
-          62.6
-        ],
         [
           "2025-11-25",
           63.2
@@ -1257,17 +1253,21 @@
         ],
         [
           "2026-12-07",
-          96.4
+          96.7
+        ],
+        [
+          "2026-12-08",
+          96.5
         ]
       ],
-      "csi_prev": 96.3,
+      "csi_prev": 96.7,
       "key": "oracle",
       "name": "Oracle",
       "note": "AI 부채 공포의 대리지표. IG 지수 최대 비금융 발행사.",
       "type": "traded"
     },
     {
-      "asof": "2026-12-07",
+      "asof": "2026-12-08",
       "basket": {
         "NVDA": 1.0
       },
@@ -1308,13 +1308,9 @@
         "ytd_high": 139.0,
         "ytd_low": 42.0
       },
-      "csi": 98.3,
-      "csi_5d": 99.0,
+      "csi": 98.5,
+      "csi_5d": 98.5,
       "csi_hist": [
-        [
-          "2025-11-24",
-          37.5
-        ],
         [
           "2025-11-25",
           37.3
@@ -2349,17 +2345,21 @@
         ],
         [
           "2026-12-07",
-          98.3
+          98.6
+        ],
+        [
+          "2026-12-08",
+          98.5
         ]
       ],
-      "csi_prev": 98.3,
+      "csi_prev": 98.6,
       "key": "nvidia",
       "name": "Nvidia",
       "note": "대차대조표가 아닌 벤더 파이낸싱·보증이 스프레드를 움직인다.",
       "type": "traded"
     },
     {
-      "asof": "2026-12-07",
+      "asof": "2026-12-08",
       "basket": {
         "CRWV": 0.6,
         "ORCL": 0.4
@@ -2397,13 +2397,9 @@
         "ytd_high": 1289.0,
         "ytd_low": 855.0
       },
-      "csi": 96.7,
-      "csi_5d": 97.8,
+      "csi": 96.9,
+      "csi_5d": 97.2,
       "csi_hist": [
-        [
-          "2025-11-24",
-          65.0
-        ],
         [
           "2025-11-25",
           64.3
@@ -3438,17 +3434,21 @@
         ],
         [
           "2026-12-07",
-          96.7
+          97.0
+        ],
+        [
+          "2026-12-08",
+          96.9
         ]
       ],
-      "csi_prev": 96.7,
+      "csi_prev": 97.0,
       "key": "openai",
       "name": "OpenAI",
       "note": "단일종목 CDS 없음. 컴퓨트 파트너(CoreWeave·Oracle) 크레딧으로 전가 — 실측 CDS는 CoreWeave 값.",
       "type": "proxy"
     },
     {
-      "asof": "2026-12-07",
+      "asof": "2026-12-08",
       "basket": {
         "AMZN": 0.3,
         "GOOGL": 0.7
@@ -3470,13 +3470,9 @@
         "ytd_high": 80.0,
         "ytd_low": 67.0
       },
-      "csi": 71.1,
-      "csi_5d": 69.7,
+      "csi": 73.2,
+      "csi_5d": 67.0,
       "csi_hist": [
-        [
-          "2025-11-24",
-          35.9
-        ],
         [
           "2025-11-25",
           34.6
@@ -4511,26 +4507,26 @@
         ],
         [
           "2026-12-07",
-          71.1
+          71.4
+        ],
+        [
+          "2026-12-08",
+          73.2
         ]
       ],
-      "csi_prev": 71.1,
+      "csi_prev": 71.4,
       "key": "anthropic",
       "name": "Anthropic",
       "note": "단일종목 CDS 없음. 리스 백스톱 제공자(Alphabet·Amazon) 크레딧으로 전가.",
       "type": "proxy"
     }
   ],
-  "generated_at": "2026-12-08T16:06:02+09:00",
+  "generated_at": "2026-12-09T07:43:03+09:00",
   "macro": {
-    "asof": "2026-12-04",
-    "bbb_oas_bp": 118.0,
-    "percentile_2y": 0.915,
+    "asof": "2026-12-07",
+    "bbb_oas_bp": 121.0,
+    "percentile_2y": 0.935,
     "series": [
-      [
-        "2025-12-09",
-        100.0
-      ],
       [
         "2025-12-10",
         100.0
@@ -5566,12 +5562,16 @@
       [
         "2026-12-04",
         118.0
+      ],
+      [
+        "2026-12-07",
+        121.0
       ]
     ]
   },
   "measured": [
     {
-      "age_days": 32,
+      "age_days": 33,
       "alert": false,
       "alert_bp": 300.0,
       "baselines": [
@@ -5661,7 +5661,7 @@
       "to_alert": 2.0
     },
     {
-      "age_days": 32,
+      "age_days": 33,
       "alert": false,
       "alert_bp": 1289.0,
       "baselines": [
