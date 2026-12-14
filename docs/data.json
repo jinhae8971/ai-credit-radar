@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-11",
+  "asof": "2026-12-14",
   "candidates": [
     {
       "bp_hint": null,
@@ -32,9 +32,9 @@
     {
       "bp_hint": null,
       "entity": "Anthropic",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LM0pXSU11enl0NkktWWZ1cVVrMU43N3J2MjNHczd0UU1yUG96VkJXSklHZ096ZllyLVpEcUdsbXdic1NzME1fT0I0OUVPUHVjb0JpUjlVQzFqQlBlZG5RSlZvR1UwcWhuY1B3?oc=5",
-      "published": "Mon, 07 Dec 2026 14:08:44 GMT",
-      "title": "Panic Mode - Brownstone Research"
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOEMzVEtMYXVkVnZua05OUUpkRjRGU2NyalFXR0doZVZza0FFUi04RTFvSTJORl9YdjBGa3FtTzBoNlpSTEZOMndqZUZObmVxMW9Ub1kxYVlzMVh1akZjdlBXRC15SXpYa3RyQXlHc1pSZE5NbVlUb3ZyeGFrYXB3Ql96blFkX2F6X1VNc1dfN2F0NlNnbnJad1ZFaFkxWjkxTXg1ajhfZG5pbEsxbnRqZ0hZbjU0VmxydTRrZEVpSTdxN3dUcndQZFMtYlZwR05XY1ViRllaVQ?oc=5",
+      "published": "Mon, 14 Dec 2026 15:20:36 GMT",
+      "title": "The AI Data Center Crisis: Why Nscale Paused Its Project for Anthropic - UA.NEWS"
     },
     {
       "bp_hint": null,
@@ -46,6 +46,20 @@
     {
       "bp_hint": null,
       "entity": "CoreWeave",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcVV4Z1h0aWtxdG5NUUJtc0Z6UXc1WXZhNGYya0FyT01XbWhGakZCbFM0c0hXNmpGcjN5T2pvQW14MnpVeGFkMmlwTEVyd3F2SEVKVEJBeXhFSU03R2RDYXg3a3FNZWYxRkZlNTRQcjRFbEMzVGw5NUVaaldtUjRFUEpfVEo4aGFOUkhMYlZyM1hYeG0tc2lFUW9qdUxPMXQx?oc=5",
+      "published": "Mon, 14 Dec 2026 14:29:21 GMT",
+      "title": "AI Data Center Debt Surges, Raising Risks for Investors - Forbes"
+    },
+    {
+      "bp_hint": null,
+      "entity": "CoreWeave",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdWloOVRpS2hfYzRQRnVXNjcyTTJYZEhOZTl4SGFhZFlzN1VadkVrUVJHWjVzeXVVVWRtMFpHd19ycVRJaFVVZDdQaVVIQ0RpNHNaeUJsUlllXzZPeUFDSjVCSWNXMDhaVngzbVdRUTA0Y2VyZVFQVl9jbnFuMHVwczYwUks5VHpSaE5vTGJEX2ZPdlVyREFLQU9zeUMxNUhsbjUxVVl1LWZONXhlNjc3RllBeUhLR2RkREEtbzZ0UlBkd2UwSVJ3eTRERm4?oc=5",
+      "published": "Thu, 10 Dec 2026 15:45:00 GMT",
+      "title": "After CoreWeave Halved in 3 Months This Wall Street Analyst Says It Will Triple in Price - 24/7 Wall St."
+    },
+    {
+      "bp_hint": null,
+      "entity": "CoreWeave",
       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNOHlTRFhwdUxnRnZyRVRLMHIzNmg3TmIwY21xTGUyaUZHLXpDRElNNkFrSlZlT0JaOGt2MlY3YXY1TmhXczZrQTRWZlg2d2VYMzFsLXc3VHJ5d2x0a21ES05WRnhrU05EbHBZcWpqY0hCNlR6Y3MzYXNTY3BBejBmcHQxWTlJSG55a0dXanJLei1VUUJFN3JBMHNVVW9YaktoVVNHYWNzNDRzOGYyVzVGcWM4RXV0TUIyNV9XaFFhSzdhcExwYkN5ZzJvMXJoSXVRb0NKUzcwY0dIRjNrNnlyXzBqTDN5QU54UV9XVmk5V2tqTG9sekxkamNoZ1VFS0Z4Q1VV?oc=5",
       "published": "Thu, 10 Dec 2026 16:30:51 GMT",
       "title": "After CoreWeave Halved in 3 Months This Wall Street Analyst Says It Will Triple in Price - The Globe and Mail"
@@ -53,9 +67,9 @@
     {
       "bp_hint": null,
       "entity": "Nvidia",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdWloOVRpS2hfYzRQRnVXNjcyTTJYZEhOZTl4SGFhZFlzN1VadkVrUVJHWjVzeXVVVWRtMFpHd19ycVRJaFVVZDdQaVVIQ0RpNHNaeUJsUlllXzZPeUFDSjVCSWNXMDhaVngzbVdRUTA0Y2VyZVFQVl9jbnFuMHVwczYwUks5VHpSaE5vTGJEX2ZPdlVyREFLQU9zeUMxNUhsbjUxVVl1LWZONXhlNjc3RllBeUhLR2RkREEtbzZ0UlBkd2UwSVJ3eTRERm4?oc=5",
-      "published": "Thu, 10 Dec 2026 15:45:00 GMT",
-      "title": "After CoreWeave Halved in 3 Months This Wall Street Analyst Says It Will Triple in Price - 24/7 Wall St."
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSlRReWYxUmtlQjJxY3RRWHVRaDZ3TFpncTRIV0d4M011cmxfaHFYSDJCdkI1RF94NlViV0VJZ3lCSk55R005M2NVNDc3SzlXMWc3bzhCQ3BoQy1kQ2pmUkp3eGR3RmtMeTF4dXpzZmNia2t1VmxpdWhXZGlnaVFjRi1EY1k2T0FuS3Z4a2ZwdHBNSm5obU90THlTYw?oc=5",
+      "published": "Thu, 10 Dec 2026 15:45:58 GMT",
+      "title": "After CoreWeave Halved in 3 Months This Wall Street Analyst Says It Will Triple in Price - Yahoo Finance"
     },
     {
       "bp_hint": null,
@@ -63,20 +77,6 @@
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ncTJUZ3RmcmRlZFB1SlFmMFE1bUN4bVpjQlVocUc4QTFMMDdqUU03d3Y1emRXY3BLVXBCV1lGVklBYVNiTlVWLWozN2dOWk92a2VkTGsxeUNpYllzdmVmWjZkSGJNclVDeW9YeDR1ZW1RbXlQS09j?oc=5",
       "published": "Wed, 09 Dec 2026 12:58:59 GMT",
       "title": "Analysts see rising odds of Nvidia credit downgrade as governance crisis deepens - Quartz"
-    },
-    {
-      "bp_hint": null,
-      "entity": "Nvidia",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVUU4cVRBOXBHNG9ETm9OQWtNV3RydjhLRXN3ckMtS0NNUkVhbFlhYVp3ck5zblBCajJlWkhpYVhyc3VzQmtiVHFsN3l0b2o1cVRHQjl1QXFzR3h0Ny1SMGtfbGZOYlpfTFM2QlF0VHY1Nmk4Z1JvU1ZTVnRSRHE3T1Z6UHRoY3lwSlFmYmtWU19LaWY1SVRYYllOSmhLcUxlMXpv?oc=5",
-      "published": "Tue, 08 Dec 2026 07:01:36 GMT",
-      "title": "As the Federal Reserve's decision coincides with NVIDIA's rush to file its 10-Q, is the market bracing for a \"Super Wednesday\"? - Moomoo"
-    },
-    {
-      "bp_hint": null,
-      "entity": "Nvidia",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRHAydm5vcE5YckROSnJkbWd1NEhkS0hKenRZUFRyTEk0RVVuTnc5dDltQ29tY1FjT0VOd0p6OFN6ODRXdG9EanV4MkJaX05HQWRybHJ3UkNGNkNPWVhyY1BzZnlTM2hQOTJmR2pfV1pFTy1yWlZjN3F4VWVrRkdWbzFjcFVDRDJXVnUxQmo1VmZReEl3bmFjbVZ3b0RVbWc4eDNLZ0RCMzhwNmJGM1NXZmNOcjJyenBmbmJvb2ZZYUxjMWhqRkhDVXl4ZXI?oc=5",
-      "published": "Tue, 08 Dec 2026 21:22:07 GMT",
-      "title": "Nvidia's AA Rating Faces Downgrade Risk Amid Jensen Huang Controversy - TradingView"
     },
     {
       "bp_hint": null,
@@ -89,43 +89,36 @@
       "bp_hint": null,
       "entity": "Nvidia",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mSmV3YkJkaEEzR1dYYTZwTm4zX3VsUTBTd2oxOXhzN1hLR0V2MDZmNHkzcklUMlhqcGFIMTRKN1JmSDhESTNJQ05rMlNFamJDajlVU0ZZbG9WdkY0RDhWUXVFZGtNbXBjOGFv?oc=5",
-      "published": "Fri, 11 Dec 2026 13:06:15 GMT",
+      "published": "Fri, 11 Dec 2026 12:21:36 GMT",
       "title": "Nvidia's role as AI cash daddy is in doubt - Axios"
     },
     {
       "bp_hint": null,
-      "entity": "OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05ZDlROEQtZ2k5T0RuVUtZeWd3NWVjQXNrYk1TMHNzNE83bVFWaFM5QklDc1VURkRqRFlMenJDa1BWd1VTZlE1c3NFTUV2MFlaQVNXUVJGYk10UWViTHNHaDF3S19vWVNFZ0s0Wms1MWQ5MGFhRXc?oc=5",
-      "published": "Mon, 07 Dec 2026 04:25:00 GMT",
-      "title": "SoftBank CDS Premiums Surge to 585bp as $64.6 Billion OpenAI Bet Triggers Credit Alarm - BigGo Finance"
+      "entity": "Nvidia",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbzBvaWkyNHQ5bnl5LWtoYWduU0c5WTItWWx6QmI3ei11TXEyS1FkSy1NcjNLSE5PWkVyRU1Ed1UxQVg3dWowUkdsWVBYYWhkdFppOHVXci1JdGRfeGFJakVPLXpVR0JZMFF0Q3NHODdra3ZVc0dYNEdUYlBSMU9Xb3pLNlI0eTF2RDl5eGtkaUJwanlnX0RJWVd4Sk9OaTNNdFEyMVRpQ1V5QkcwYVI2U1B6U3c?oc=5",
+      "published": "Mon, 14 Dec 2026 14:52:16 GMT",
+      "title": "Oracle Steals Nvidia's Spotlight as Short Volume Falls Ahead Earnings: Short Seller Tracker - Moomoo"
     },
     {
       "bp_hint": null,
       "entity": "OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdURuZ1Z6el9VejljbWxDR2lNTUpOLXpZUHZla1QxY25fYzhMdmVVOGFTN1RIaEJSMjJHZHFybERFZ19ia1VuQ194dTBhTGIxSl8xbWFJVG5PWFFmNmIwNkpqSDFFN0I3Zk94R0xlMVFKZXllbXAwV2xIb3dtQS0zTEc5X3hHRW9tU2w1YktHWEdLSDBXUURDR0hxQWIwVEhwelRiQi1zRUUwd1YzVFFN?oc=5",
-      "published": "Mon, 07 Dec 2026 01:50:00 GMT",
-      "title": "SoftBank Credit Risk Hits Highest Since 2009 on OpenAI Concerns - Bloomberg"
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONWFtSF80TDQ2d0UydzBMMjJFU0xzbkY4aUVfdHZBOHh3WEtvUEk0U0hrU1NVNnR0VzBHZVUxelVKdUhZRG1yQlBQZUVKa2JYV1J1VUNzWkE4TFI4WkpZM1h1aW1WdllpWjZXWnB4b3AtUEdrdFV3ZjJEdHVYd01FUl95cmRVZFdJUC1idmhvMFA0X01iQ3BHUHhNZw?oc=5",
+      "published": "Wed, 09 Dec 2026 21:11:27 GMT",
+      "title": "Adding Another Big Name To My First AI Casualties List - Seeking Alpha"
     },
     {
       "bp_hint": null,
       "entity": "OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZjdpd2tTTUQ1cHFQeHdGMUtFMWFJcWdCeUtpWVJBNzJ2cVphU0ZrTFhHMkg4MVNnR1U4T014OWk4YnNUOWo4MTBlZHk5XzhoNUZfN2pXZ0RDWUhhMG1FLTI4UV8tQXhNMjNTMHR0MXMzdzE4cWxJSHppb2owVDNySXJ3WU5NUi00TlJORC1jVS1TLUlwNFpDOUo2UmZEYlE4X1lFR01oUlJselg1NXBoM0RaZw?oc=5",
-      "published": "Mon, 07 Dec 2026 05:17:07 GMT",
-      "title": "SoftBank credit risk surges to highest level since 2009 on OpenAI concerns, Bloomberg reports - MLQ.ai"
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxON0lNaW14NTNhVGxGSk5SaFBoU2VlUWFMelJZSGY4WUZHOEN3MHZWT1RfSmUxRTF5RVR3VVF5anhNX2tQYVZRazVMQ2Z2bDJhN3hZNWRpdUxGQy1sUHZjZ1B5b2ZwakJyN1J3VXpTRm40LVRmaWF6NW5Gc25WRlR1WkZPYnhMeTZKTGxFZ0NzYVdVNGhKSUo3TzdLOEhFdw?oc=5",
+      "published": "Tue, 08 Dec 2026 13:39:05 GMT",
+      "title": "Amid OpenAI’s Slowdown, Oracle Stock Looks Unappealing - Yahoo Finance"
     },
     {
       "bp_hint": null,
       "entity": "OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQWVaZDhxdkpVV0Q4eFQ0QVNhOG5CUXotQm83ejNadG9taWFJTjZlWElsREtDQzlyNmdvSm1hZWN0U2ZZaURQT2lrR3AwSzJ5QjRuQmxfTHFmMVNpQkZLOGMtMXRkM2hxODlLenVMRzNqQWRsSUlxZmRFZWotMXZpOFNaajRNNXBENGxxSGRLaFZJMFZSbHJpdzNnbw?oc=5",
-      "published": "Mon, 07 Dec 2026 07:49:00 GMT",
-      "title": "SoftBank's Credit Risk Hits a 17-Year High. Is the OpenAI Bet Souring? - Yahoo Finance"
-    },
-    {
-      "bp_hint": null,
-      "entity": "OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtR0toMGctSHVlMjZVMGZZZGdGOHVjczFnelE4WGw1WDB4N1VWODdwTnR6bnl0RzFyMmtlMGVvcjVaUWg0OG1jVXY1MWxtbUtBVnhKN3BsVGZ4TllEXzBXamY1MWNmRVZjNVY1cVd5czJHNnB6djZYU2V2WG1ldDA?oc=5",
-      "published": "Mon, 07 Dec 2026 17:53:44 GMT",
-      "title": "SoftBank's default-insurance costs are climbing to a 17-year high on OpenAI woes - Quartz"
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPR09wOTRPTEhkVGN4Zjg0VFpIT0dySXQyVmRoYVBsUVFOWVIyVkxRNnBmcG8xcGxLbVlLQUhneFRuaEFWSkJGZDFxOXBMM0VycHdLY1NLT1BSN0VxallqSWpjaEZyOExqS0wtaW5lMnJJektWb2ZPSkktMjJ2TUJEODBoVXVRTE95d0FXenF1U2V1XzZ1MkkwSkNyMDJtLVNwTl9NZDZkd3JCZXhGWllxQ3c4MVYwOEF3WFB0a1hscDhpUDRPYTZkS1pPci01TXNWSjBDVlRNbVE?oc=5",
+      "published": "Mon, 14 Dec 2026 04:11:00 GMT",
+      "title": "SoftBank CDS Risk Hits 17-Year High as Market Draws Lehman Brothers Comparison - TradingView"
     },
     {
       "bp_hint": null,
@@ -137,37 +130,23 @@
     {
       "bp_hint": null,
       "entity": "Oracle",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY2d3a2xSMGdnb183OVhPNHhiMlF2b0JlTFQ2YzBHTW5vY01UMllPZlpsUmluQnlEclVreDREa0dQcndaeDAzYXpKamNwd2JjdGJobXJUWmozTnViOUpXSjZEYTJ0M3RUSjFza0tUNmVzLUpDcVpEdTMzYWtIQkZIc0pHVzExOGdNZi15S1FGREdEbjZmT3dBRTY5MXU?oc=5",
-      "published": "Tue, 08 Dec 2026 13:39:05 GMT",
-      "title": "Amid OpenAI’s Slowdown, Oracle Stock Looks Unappealing - Barchart.com"
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUmJWSEs0V0d5VjFyMHBtVEV1bjR0OEdXNm1uQmRyU0gzUW9YN0RiU2NwRVpXcUVTSnVYbUFXTGdTeG5mSmpJaWZBTDhrRTBuTXlmWFl3NE0ySm9pSzU4MmlsT1laZ3Rob3M1TlNfMHFDOVFxVTBZVVJqX1FxOW1TdGZqeDJjTnNvTlU0Z2VoanoyNmU3UGx1WmVKVURhRXBVc2lV?oc=5",
+      "published": "Mon, 14 Dec 2026 17:30:00 GMT",
+      "title": "All Eyes on Oracle as Cap Ex Projections Take Massive Hit - RealMoney Pro"
     },
     {
       "bp_hint": null,
       "entity": "Oracle",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYVZuZXFZZW10UGw4UXZUZzdRYmJ3RURrRDdRTE8taGhEUFo1STdwRXBSNW5aajFEM2RwcXFZQWtVY3ZBV1NfVUdfdHpPM2pWUVQ3Mk1xamNvQ1RzRTZHeHJfLV90U0VIcDZ5a2R5Tm16Wi1TdU0tSkhPWWFYMl9KYjV3RFNvaHo4dDVjNUlDendVTkRrUFhrLWNsbXU3Um01enU4bGRHVVcxbjR0dXZ0OHRsWFVFc2Uyc1VFQjFmeUdRM1k?oc=5",
-      "published": "Mon, 07 Dec 2026 13:37:00 GMT",
-      "title": "Lawsuit Accuses Larry Ellison and Safra Catz of Pumping Oracle Stock With AI Hype - 24/7 Wall St."
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRzZ3dHkyQVhwalU0R1hpMnFsVDBuY3phU0x4N3F2SzRfX0RjUkdGczVPWi1KdGVER0x3bzNIZ1JmV2pFYks5RERIVWxFTEJCYXF2LXhRY3FXMWh3MmpqbThqNXNMY2JJRXhFSTI3WEpRZDl2WG85UmM5TjZkdy1zejFQMFljTmhfTlhsS3huTUlGSEx4Vm1wOW90YVgzZWw3NTVoWHEzeTRZRGlxeDBDSmpTRmI3QnJqb1Bzd2hqZnFKcWIxTEh0bGVDdU9EemtKTTRNd2ZkeWFUQQ?oc=5",
+      "published": "Thu, 10 Dec 2026 11:00:00 GMT",
+      "title": "Oracle's AI spending spree has Wall Street pricing its debt like junk: Chart of the Day - Yahoo Finance"
     },
     {
       "bp_hint": null,
       "entity": "Oracle",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeUtaVVFsdnJsOEJwa2M5NWt5UXpEV0hIeEhiWHlNNkZyVEtfYTB6ZUF2V2MzR3Y5YmFtOUpQMUtESUY5UW5KOU9Qa2x0VkhkM3RlZGd1a3pFbGxmeS12eGgxZWNUVVVPLVl0eHZub05relgxU19PUTF2Ui0tRDFBSmxpSjVJN0J4SVhRcHh3?oc=5",
-      "published": "Mon, 07 Dec 2026 02:23:00 GMT",
-      "title": "ORCL Dips To Over 3-Year Low: Debt Fears Rise Ahead Of Q2 Results As OpenAI Growth Concerns Rattle Investors - Yahoo Finance"
-    },
-    {
-      "bp_hint": null,
-      "entity": "Oracle",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVVGhvazRRQU9mblV6dTZDZjk2dzJZeUI5bjJ6c3A2Vk13WmdrYkhDZkF3bjJySnJGd0thQzJ6U2FsLVkxSHFvMy1tM3dXeDYtbUk0a00yeUF0NEhlOWtMN3pPRUZxM3dGc2dMME8wMGVvSWVPQjlISQ?oc=5",
-      "published": "Mon, 07 Dec 2026 04:52:00 GMT",
-      "title": "Oracle Stock Falls Below $100 as Credit Default Swaps Hit Record High - EBC Financial Group"
-    },
-    {
-      "bp_hint": null,
-      "entity": "Oracle",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS0xhY1BtRjZxVW5Ha1hzQkdxUWtEMEtyTF9ITlN5d09kVkJFR01Pb0ZKYVkzcEhWaVI5MC1MbEFDbDBUU1FiUHYzRTFEbkg1V3ZUeWR2RGxYVVVuU1p3WGhyX2syRkF5c09OZC1ZRUtmeGdnWFhfQnpCdS1DUGRaR1hLY25lSXhLY0ZMUW9Ddk96R25pVE1VWFgySEx0bFdRcW0zWnJn?oc=5",
-      "published": "Mon, 07 Dec 2026 22:07:20 GMT",
-      "title": "Oracle Stock Hits Three-Year Low as AI Infrastructure Financing Costs Surge - Coinpaper"
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWm5UdWt4ZGNjSzNRQlY0cG1OTU9YdlY3d3IwbFNUSS1ObTJ4bFhLTnd0SDNvdUg1YzRYWnB5NEpSb1lZajBxYmkycjdjNXVpdDczQjI2SkFTbFFQTXREcHFPek96RmdHbXZKZkd3aU1rbGN3SlROWElUamcxYWxwYlJPOUJoZFRYLVFNWjdrUDE3Z1MtUzhmaEFLbDJsSFlMeTlKRENzQno0cE5BY004cGxXLVB2amEwZGJZVWc2ZnpNRmo5QXFXeVc4M1E?oc=5",
+      "published": "Wed, 09 Dec 2026 17:45:00 GMT",
+      "title": "Oracle’s $664 Billion Backlog Isn’t IOUs—$75 Billion Is Already Prepaid or Customer-Supplied - 24/7 Wall St."
     },
     {
       "bp_hint": 400.0,
@@ -175,12 +154,26 @@
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaEk1X3dqWDZLaEx2cFFERG1zNGtla2tEMUZsZUtucHdBb3lBYjVCdG5wSkpFc2dNMFY0blFDOXhOM2tqVTUxRWktTVJ3RWp0UzV6VnRlcHhabm93djAwZXhfTTRPNXlfMjN0dk5FMFpUZEdObWxKUFhRSHhtcUsxR2ZSVzZZb2w2aXJ5Y1VuTDN2RzBLelFSYTc2TG1DcUdZSW5OZVdBV2ozMEFXSlg0bFNyMmxITDc0dElmdnZRNWZXcE0yQVhMWQ?oc=5",
       "published": "Fri, 11 Dec 2026 17:13:07 GMT",
       "title": "Oracle’s Default Swaps Are “Over 400 Basis Points at a Record High.” CoreWeave Is Flashing the Same Warning - TIKR.com"
+    },
+    {
+      "bp_hint": 400.0,
+      "entity": "Oracle",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45LUlQQmFJanROeXlnMEFtdVhHOHNZbG5oYW9IX2ZMYlk5TFE0VUhJOXd5Zk95S1lDYnp1bTVadU0zYTJFbzlDSHZubm1VNmZicHR1cmJoUFA2VWR4S1BNVWg3c2IxNTJ1Y3VGVi1pakFRcE4wTV9mTw?oc=5",
+      "published": "Mon, 14 Dec 2026 20:05:20 GMT",
+      "title": "Oracle’s credit default swap spread doubles to 400 basis points in three months - Crypto Briefing"
+    },
+    {
+      "bp_hint": 400.0,
+      "entity": "Oracle",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdW4wMFZtUzViMVRtZmpPRksxd2J1ek5CU2U1eWx4RWxpMTBNR0RkM1VVVmt5aFlWNmEyVFltcXI4dVM4RzExeUFwdjg0YlRydy15NERiQWJYRkh6ZkRjWXphWXFIYVVHVmhSbUlhQzIwak9sNlZPQ3laWEg3S0N3YmY0cHdXN2VEZm1PSzhpbi0wSEVZcjlNX0dGM1Y3U0Nfb014MTdodW0?oc=5",
+      "published": "Mon, 14 Dec 2026 21:01:49 GMT",
+      "title": "Oracle’s credit default swap spread doubles to 400 basis points in three months - PrimeXBT"
     }
   ],
-  "candidates_date": "2026-12-14",
+  "candidates_date": "2026-12-15",
   "entities": [
     {
-      "asof": "2026-12-11",
+      "asof": "2026-12-14",
       "basket": {
         "ORCL": 1.0
       },
@@ -237,40 +230,36 @@
         "ytd_high": 298.0,
         "ytd_low": 145.0
       },
-      "csi": 95.1,
-      "csi_5d": 96.3,
+      "csi": 95.3,
+      "csi_5d": 96.7,
       "csi_hist": [
         [
-          "2025-12-01",
-          62.5
-        ],
-        [
           "2025-12-02",
-          63.7
+          63.5
         ],
         [
           "2025-12-03",
-          63.3
+          63.2
         ],
         [
           "2025-12-04",
-          73.4
+          73.2
         ],
         [
           "2025-12-05",
-          71.5
+          71.4
         ],
         [
           "2025-12-08",
-          69.7
+          69.5
         ],
         [
           "2025-12-09",
-          69.7
+          69.5
         ],
         [
           "2025-12-10",
-          68.8
+          68.6
         ],
         [
           "2025-12-11",
@@ -278,31 +267,31 @@
         ],
         [
           "2025-12-12",
-          79.8
+          79.7
         ],
         [
           "2025-12-15",
-          80.0
+          79.9
         ],
         [
           "2025-12-16",
-          81.6
+          81.5
         ],
         [
           "2025-12-17",
-          82.4
+          82.3
         ],
         [
           "2025-12-18",
-          81.9
+          81.8
         ],
         [
           "2025-12-19",
-          82.6
+          82.5
         ],
         [
           "2025-12-22",
-          81.1
+          81.0
         ],
         [
           "2025-12-23",
@@ -318,7 +307,7 @@
         ],
         [
           "2025-12-29",
-          77.9
+          77.8
         ],
         [
           "2025-12-30",
@@ -330,107 +319,107 @@
         ],
         [
           "2026-01-02",
-          78.0
-        ],
-        [
-          "2026-01-05",
-          77.5
-        ],
-        [
-          "2026-01-06",
-          76.1
-        ],
-        [
-          "2026-01-07",
-          76.9
-        ],
-        [
-          "2026-01-08",
-          76.8
-        ],
-        [
-          "2026-01-09",
           77.9
         ],
         [
+          "2026-01-05",
+          77.4
+        ],
+        [
+          "2026-01-06",
+          76.0
+        ],
+        [
+          "2026-01-07",
+          76.8
+        ],
+        [
+          "2026-01-08",
+          76.7
+        ],
+        [
+          "2026-01-09",
+          77.8
+        ],
+        [
           "2026-01-12",
-          69.2
+          69.0
         ],
         [
           "2026-01-13",
-          66.5
+          66.4
         ],
         [
           "2026-01-14",
-          67.8
+          67.7
         ],
         [
           "2026-01-15",
-          67.6
+          67.5
         ],
         [
           "2026-01-16",
-          65.1
+          64.9
         ],
         [
           "2026-01-20",
-          68.1
+          68.0
         ],
         [
           "2026-01-21",
-          64.6
+          64.4
         ],
         [
           "2026-01-22",
-          63.7
+          63.5
         ],
         [
           "2026-01-23",
-          63.8
+          63.6
         ],
         [
           "2026-01-26",
-          65.0
+          64.9
         ],
         [
           "2026-01-27",
-          65.7
-        ],
-        [
-          "2026-01-28",
-          65.4
-        ],
-        [
-          "2026-01-29",
           65.6
         ],
         [
+          "2026-01-28",
+          65.3
+        ],
+        [
+          "2026-01-29",
+          65.4
+        ],
+        [
           "2026-01-30",
-          66.1
+          66.0
         ],
         [
           "2026-02-02",
-          66.2
+          66.1
         ],
         [
           "2026-02-03",
-          66.9
+          66.7
         ],
         [
           "2026-02-04",
-          69.1
+          69.0
         ],
         [
           "2026-02-05",
-          73.1
+          73.0
         ],
         [
           "2026-02-06",
-          75.0
+          74.9
         ],
         [
           "2026-02-09",
-          80.6
+          80.5
         ],
         [
           "2026-02-10",
@@ -446,23 +435,23 @@
         ],
         [
           "2026-02-13",
-          82.1
+          82.0
         ],
         [
           "2026-02-17",
-          83.7
+          83.6
         ],
         [
           "2026-02-18",
-          80.2
+          80.1
         ],
         [
           "2026-02-19",
-          79.4
+          79.3
         ],
         [
           "2026-02-20",
-          80.5
+          80.4
         ],
         [
           "2026-02-23",
@@ -474,7 +463,7 @@
         ],
         [
           "2026-02-25",
-          83.6
+          83.5
         ],
         [
           "2026-02-26",
@@ -482,7 +471,7 @@
         ],
         [
           "2026-02-27",
-          87.9
+          87.8
         ],
         [
           "2026-03-02",
@@ -506,67 +495,67 @@
         ],
         [
           "2026-03-09",
-          80.4
+          80.3
         ],
         [
           "2026-03-10",
-          71.3
+          71.1
         ],
         [
           "2026-03-11",
-          75.2
+          75.1
         ],
         [
           "2026-03-12",
-          75.3
+          75.2
         ],
         [
           "2026-03-13",
-          76.7
+          76.6
         ],
         [
           "2026-03-16",
-          78.0
+          77.9
         ],
         [
           "2026-03-17",
-          72.6
+          72.5
         ],
         [
           "2026-03-18",
-          73.6
+          73.5
         ],
         [
           "2026-03-19",
-          77.1
+          77.0
         ],
         [
           "2026-03-20",
-          78.7
+          78.6
         ],
         [
           "2026-03-23",
-          74.2
+          74.1
         ],
         [
           "2026-03-24",
-          78.2
+          78.1
         ],
         [
           "2026-03-25",
-          78.0
+          77.9
         ],
         [
           "2026-03-26",
-          79.3
+          79.2
         ],
         [
           "2026-03-27",
-          80.1
+          80.0
         ],
         [
           "2026-03-30",
-          80.4
+          80.3
         ],
         [
           "2026-03-31",
@@ -574,11 +563,11 @@
         ],
         [
           "2026-04-01",
-          81.0
+          80.9
         ],
         [
           "2026-04-02",
-          80.2
+          80.1
         ],
         [
           "2026-04-06",
@@ -586,19 +575,19 @@
         ],
         [
           "2026-04-07",
-          80.1
+          80.0
         ],
         [
           "2026-04-08",
-          79.2
+          79.1
         ],
         [
           "2026-04-09",
-          69.4
+          69.3
         ],
         [
           "2026-04-10",
-          68.9
+          68.7
         ],
         [
           "2026-04-13",
@@ -606,11 +595,11 @@
         ],
         [
           "2026-04-14",
-          75.3
+          75.2
         ],
         [
           "2026-04-15",
-          73.1
+          73.0
         ],
         [
           "2026-04-16",
@@ -630,7 +619,7 @@
         ],
         [
           "2026-04-22",
-          58.9
+          58.8
         ],
         [
           "2026-04-23",
@@ -638,7 +627,7 @@
         ],
         [
           "2026-04-24",
-          63.9
+          63.8
         ],
         [
           "2026-04-27",
@@ -682,31 +671,31 @@
         ],
         [
           "2026-05-11",
-          54.1
+          54.0
         ],
         [
           "2026-05-12",
-          53.7
+          53.6
         ],
         [
           "2026-05-13",
-          52.9
+          52.8
         ],
         [
           "2026-05-14",
-          51.2
+          51.1
         ],
         [
           "2026-05-15",
-          50.6
+          50.5
         ],
         [
           "2026-05-18",
-          52.3
+          52.2
         ],
         [
           "2026-05-19",
-          52.9
+          52.8
         ],
         [
           "2026-05-20",
@@ -714,31 +703,31 @@
         ],
         [
           "2026-05-21",
-          48.2
+          48.1
         ],
         [
           "2026-05-22",
-          47.6
+          47.5
         ],
         [
           "2026-05-26",
-          47.6
+          47.5
         ],
         [
           "2026-05-27",
-          44.6
+          44.5
         ],
         [
           "2026-05-28",
-          48.4
+          48.3
         ],
         [
           "2026-05-29",
-          50.4
+          50.3
         ],
         [
           "2026-06-01",
-          47.4
+          47.3
         ],
         [
           "2026-06-02",
@@ -790,7 +779,7 @@
         ],
         [
           "2026-06-18",
-          63.4
+          63.3
         ],
         [
           "2026-06-22",
@@ -826,71 +815,71 @@
         ],
         [
           "2026-07-02",
-          53.5
+          53.4
         ],
         [
           "2026-07-06",
-          52.0
+          51.9
         ],
         [
           "2026-07-07",
-          45.3
+          45.2
         ],
         [
           "2026-07-08",
-          45.4
+          45.3
         ],
         [
           "2026-07-09",
-          54.0
+          53.9
         ],
         [
           "2026-07-10",
-          59.8
+          59.7
         ],
         [
           "2026-07-13",
-          63.5
+          63.4
         ],
         [
           "2026-07-14",
-          66.1
+          65.9
         ],
         [
           "2026-07-15",
-          64.1
+          64.0
         ],
         [
           "2026-07-16",
-          66.5
+          66.4
         ],
         [
           "2026-07-17",
-          69.0
+          68.9
         ],
         [
           "2026-07-20",
-          68.7
+          68.6
         ],
         [
           "2026-07-21",
-          72.8
+          72.7
         ],
         [
           "2026-07-22",
-          69.9
+          69.8
         ],
         [
           "2026-07-23",
-          71.0
+          70.9
         ],
         [
           "2026-07-24",
-          72.5
+          72.4
         ],
         [
           "2026-07-27",
-          76.7
+          76.6
         ],
         [
           "2026-07-28",
@@ -898,7 +887,7 @@
         ],
         [
           "2026-07-29",
-          76.8
+          76.7
         ],
         [
           "2026-07-30",
@@ -930,7 +919,7 @@
         ],
         [
           "2026-08-10",
-          78.4
+          78.3
         ],
         [
           "2026-08-11",
@@ -942,7 +931,7 @@
         ],
         [
           "2026-08-13",
-          73.1
+          73.0
         ],
         [
           "2026-08-14",
@@ -958,15 +947,15 @@
         ],
         [
           "2026-08-19",
-          82.4
+          82.3
         ],
         [
           "2026-08-20",
-          80.0
+          79.9
         ],
         [
           "2026-08-21",
-          76.9
+          76.8
         ],
         [
           "2026-08-24",
@@ -974,59 +963,59 @@
         ],
         [
           "2026-08-25",
-          78.7
+          78.6
         ],
         [
           "2026-08-26",
-          77.3
+          77.2
         ],
         [
           "2026-08-27",
-          73.5
+          73.4
         ],
         [
           "2026-08-28",
-          72.9
+          72.8
         ],
         [
           "2026-08-31",
-          65.2
+          65.1
         ],
         [
           "2026-09-01",
-          67.6
+          67.5
         ],
         [
           "2026-09-02",
-          68.9
+          68.8
         ],
         [
           "2026-09-03",
-          73.8
+          73.7
         ],
         [
           "2026-09-04",
-          69.7
+          69.6
         ],
         [
           "2026-09-08",
-          62.1
+          62.0
         ],
         [
           "2026-09-09",
-          60.5
+          60.4
         ],
         [
           "2026-09-10",
-          67.0
+          66.9
         ],
         [
           "2026-09-11",
-          65.7
+          65.6
         ],
         [
           "2026-09-14",
-          67.3
+          67.2
         ],
         [
           "2026-09-15",
@@ -1034,23 +1023,23 @@
         ],
         [
           "2026-09-16",
-          63.6
+          63.5
         ],
         [
           "2026-09-17",
-          59.2
+          59.1
         ],
         [
           "2026-09-18",
-          56.8
+          56.7
         ],
         [
           "2026-09-21",
-          53.3
+          53.2
         ],
         [
           "2026-09-22",
-          50.4
+          50.3
         ],
         [
           "2026-09-23",
@@ -1062,7 +1051,7 @@
         ],
         [
           "2026-09-25",
-          57.1
+          57.0
         ],
         [
           "2026-09-28",
@@ -1070,11 +1059,11 @@
         ],
         [
           "2026-09-29",
-          64.4
+          64.3
         ],
         [
           "2026-09-30",
-          61.7
+          61.6
         ],
         [
           "2026-10-01",
@@ -1082,31 +1071,31 @@
         ],
         [
           "2026-10-02",
-          55.8
+          55.7
         ],
         [
           "2026-10-05",
-          53.4
+          53.3
         ],
         [
           "2026-10-06",
-          51.3
+          51.2
         ],
         [
           "2026-10-07",
-          51.4
+          51.3
         ],
         [
           "2026-10-08",
-          51.6
+          51.5
         ],
         [
           "2026-10-09",
-          54.9
+          54.8
         ],
         [
           "2026-10-12",
-          54.3
+          54.2
         ],
         [
           "2026-10-13",
@@ -1114,11 +1103,11 @@
         ],
         [
           "2026-10-14",
-          64.3
+          64.2
         ],
         [
           "2026-10-15",
-          63.9
+          63.8
         ],
         [
           "2026-10-16",
@@ -1130,7 +1119,7 @@
         ],
         [
           "2026-10-20",
-          65.5
+          65.4
         ],
         [
           "2026-10-21",
@@ -1166,7 +1155,7 @@
         ],
         [
           "2026-11-02",
-          91.5
+          91.4
         ],
         [
           "2026-11-03",
@@ -1194,7 +1183,7 @@
         ],
         [
           "2026-11-11",
-          83.2
+          83.1
         ],
         [
           "2026-11-12",
@@ -1218,7 +1207,7 @@
         ],
         [
           "2026-11-19",
-          96.6
+          96.5
         ],
         [
           "2026-11-20",
@@ -1230,7 +1219,7 @@
         ],
         [
           "2026-11-24",
-          97.9
+          97.8
         ],
         [
           "2026-11-25",
@@ -1278,17 +1267,21 @@
         ],
         [
           "2026-12-11",
-          95.1
+          95.3
+        ],
+        [
+          "2026-12-14",
+          95.3
         ]
       ],
-      "csi_prev": 95.1,
+      "csi_prev": 95.3,
       "key": "oracle",
       "name": "Oracle",
       "note": "AI 부채 공포의 대리지표. IG 지수 최대 비금융 발행사.",
       "type": "traded"
     },
     {
-      "asof": "2026-12-11",
+      "asof": "2026-12-14",
       "basket": {
         "NVDA": 1.0
       },
@@ -1329,60 +1322,56 @@
         "ytd_high": 139.0,
         "ytd_low": 42.0
       },
-      "csi": 98.3,
-      "csi_5d": 98.3,
+      "csi": 98.5,
+      "csi_5d": 98.6,
       "csi_hist": [
         [
-          "2025-12-01",
-          35.1
-        ],
-        [
           "2025-12-02",
-          33.4
+          33.6
         ],
         [
           "2025-12-03",
-          33.7
+          33.9
         ],
         [
           "2025-12-04",
-          31.3
+          31.4
         ],
         [
           "2025-12-05",
-          30.4
+          30.5
         ],
         [
           "2025-12-08",
-          28.2
+          28.3
         ],
         [
           "2025-12-09",
-          24.0
+          24.1
         ],
         [
           "2025-12-10",
-          23.3
+          23.4
         ],
         [
           "2025-12-11",
-          24.8
+          24.9
         ],
         [
           "2025-12-12",
-          28.9
+          29.0
         ],
         [
           "2025-12-15",
-          28.6
+          28.7
         ],
         [
           "2025-12-16",
-          31.0
+          31.1
         ],
         [
           "2025-12-17",
-          35.8
+          35.9
         ],
         [
           "2025-12-18",
@@ -1390,35 +1379,35 @@
         ],
         [
           "2025-12-19",
-          27.6
+          27.7
         ],
         [
           "2025-12-22",
-          26.9
+          27.0
         ],
         [
           "2025-12-23",
-          23.7
+          23.8
         ],
         [
           "2025-12-24",
-          21.2
+          21.3
         ],
         [
           "2025-12-26",
-          20.3
+          20.4
         ],
         [
           "2025-12-29",
-          21.4
+          21.5
         ],
         [
           "2025-12-30",
-          22.2
+          22.3
         ],
         [
           "2025-12-31",
-          22.7
+          22.8
         ],
         [
           "2026-01-02",
@@ -1430,7 +1419,7 @@
         ],
         [
           "2026-01-06",
-          22.6
+          22.7
         ],
         [
           "2026-01-07",
@@ -1446,7 +1435,7 @@
         ],
         [
           "2026-01-12",
-          20.9
+          21.0
         ],
         [
           "2026-01-13",
@@ -1458,7 +1447,7 @@
         ],
         [
           "2026-01-15",
-          18.2
+          18.3
         ],
         [
           "2026-01-16",
@@ -1466,15 +1455,15 @@
         ],
         [
           "2026-01-20",
-          23.7
+          23.8
         ],
         [
           "2026-01-21",
-          17.1
+          17.2
         ],
         [
           "2026-01-22",
-          15.9
+          16.0
         ],
         [
           "2026-01-23",
@@ -1510,19 +1499,19 @@
         ],
         [
           "2026-02-04",
-          34.2
+          34.3
         ],
         [
           "2026-02-05",
-          36.5
+          36.6
         ],
         [
           "2026-02-06",
-          36.0
+          36.1
         ],
         [
           "2026-02-09",
-          29.8
+          29.9
         ],
         [
           "2026-02-10",
@@ -1530,7 +1519,7 @@
         ],
         [
           "2026-02-11",
-          29.4
+          29.5
         ],
         [
           "2026-02-12",
@@ -1542,31 +1531,31 @@
         ],
         [
           "2026-02-17",
-          34.7
+          34.8
         ],
         [
           "2026-02-18",
-          29.3
+          29.4
         ],
         [
           "2026-02-19",
-          29.0
+          29.2
         ],
         [
           "2026-02-20",
-          28.2
+          28.3
         ],
         [
           "2026-02-23",
-          29.0
+          29.1
         ],
         [
           "2026-02-24",
-          29.3
+          29.5
         ],
         [
           "2026-02-25",
-          27.2
+          27.3
         ],
         [
           "2026-02-26",
@@ -1574,107 +1563,107 @@
         ],
         [
           "2026-02-27",
-          44.8
+          44.7
         ],
         [
           "2026-03-02",
-          41.4
+          41.3
         ],
         [
           "2026-03-03",
-          42.2
+          42.1
         ],
         [
           "2026-03-04",
-          39.1
+          39.0
         ],
         [
           "2026-03-05",
-          38.5
-        ],
-        [
-          "2026-03-06",
-          46.0
-        ],
-        [
-          "2026-03-09",
-          35.5
-        ],
-        [
-          "2026-03-10",
-          32.3
-        ],
-        [
-          "2026-03-11",
-          32.8
-        ],
-        [
-          "2026-03-12",
-          35.7
-        ],
-        [
-          "2026-03-13",
           38.4
         ],
         [
-          "2026-03-16",
-          37.1
-        ],
-        [
-          "2026-03-17",
-          36.6
-        ],
-        [
-          "2026-03-18",
-          36.8
-        ],
-        [
-          "2026-03-19",
-          38.8
-        ],
-        [
-          "2026-03-20",
-          46.1
-        ],
-        [
-          "2026-03-23",
+          "2026-03-06",
           45.9
         ],
         [
+          "2026-03-09",
+          35.6
+        ],
+        [
+          "2026-03-10",
+          32.4
+        ],
+        [
+          "2026-03-11",
+          32.9
+        ],
+        [
+          "2026-03-12",
+          35.8
+        ],
+        [
+          "2026-03-13",
+          38.5
+        ],
+        [
+          "2026-03-16",
+          37.2
+        ],
+        [
+          "2026-03-17",
+          36.7
+        ],
+        [
+          "2026-03-18",
+          36.9
+        ],
+        [
+          "2026-03-19",
+          38.9
+        ],
+        [
+          "2026-03-20",
+          46.2
+        ],
+        [
+          "2026-03-23",
+          46.0
+        ],
+        [
           "2026-03-24",
-          44.8
+          44.9
         ],
         [
           "2026-03-25",
-          42.8
+          42.9
         ],
         [
           "2026-03-26",
-          47.6
+          47.7
         ],
         [
           "2026-03-27",
-          50.7
-        ],
-        [
-          "2026-03-30",
           50.8
         ],
         [
+          "2026-03-30",
+          50.9
+        ],
+        [
           "2026-03-31",
-          48.0
+          48.1
         ],
         [
           "2026-04-01",
-          45.0
+          45.1
         ],
         [
           "2026-04-02",
-          42.8
+          42.9
         ],
         [
           "2026-04-06",
-          40.6
+          40.7
         ],
         [
           "2026-04-07",
@@ -1682,15 +1671,15 @@
         ],
         [
           "2026-04-08",
-          33.7
+          33.8
         ],
         [
           "2026-04-09",
-          32.1
+          32.2
         ],
         [
           "2026-04-10",
-          29.7
+          29.8
         ],
         [
           "2026-04-13",
@@ -1698,27 +1687,27 @@
         ],
         [
           "2026-04-14",
-          26.1
+          26.2
         ],
         [
           "2026-04-15",
-          23.6
+          23.7
         ],
         [
           "2026-04-16",
-          23.6
+          23.7
         ],
         [
           "2026-04-17",
-          21.4
+          21.5
         ],
         [
           "2026-04-20",
-          18.6
+          18.7
         ],
         [
           "2026-04-21",
-          18.8
+          18.9
         ],
         [
           "2026-04-22",
@@ -1726,7 +1715,7 @@
         ],
         [
           "2026-04-23",
-          19.4
+          19.5
         ],
         [
           "2026-04-24",
@@ -1734,11 +1723,11 @@
         ],
         [
           "2026-04-27",
-          14.0
+          14.1
         ],
         [
           "2026-04-28",
-          17.1
+          17.2
         ],
         [
           "2026-04-29",
@@ -1746,7 +1735,7 @@
         ],
         [
           "2026-04-30",
-          27.0
+          27.1
         ],
         [
           "2026-05-01",
@@ -1754,39 +1743,39 @@
         ],
         [
           "2026-05-04",
-          26.8
+          26.9
         ],
         [
           "2026-05-05",
-          26.0
+          26.1
         ],
         [
           "2026-05-06",
-          25.2
+          25.3
         ],
         [
           "2026-05-07",
-          23.6
+          23.8
         ],
         [
           "2026-05-08",
-          21.4
+          21.5
         ],
         [
           "2026-05-11",
-          20.6
+          20.7
         ],
         [
           "2026-05-12",
-          18.2
+          18.3
         ],
         [
           "2026-05-13",
-          18.5
+          18.6
         ],
         [
           "2026-05-14",
-          19.8
+          19.9
         ],
         [
           "2026-05-15",
@@ -1802,7 +1791,7 @@
         ],
         [
           "2026-05-20",
-          27.7
+          27.6
         ],
         [
           "2026-05-21",
@@ -1814,27 +1803,27 @@
         ],
         [
           "2026-05-26",
-          28.0
+          28.1
         ],
         [
           "2026-05-27",
-          28.9
+          29.1
         ],
         [
           "2026-05-28",
-          27.9
+          28.1
         ],
         [
           "2026-05-29",
-          26.1
+          26.2
         ],
         [
           "2026-06-01",
-          24.7
+          24.8
         ],
         [
           "2026-06-02",
-          25.5
+          25.6
         ],
         [
           "2026-06-03",
@@ -1842,7 +1831,7 @@
         ],
         [
           "2026-06-04",
-          26.1
+          26.2
         ],
         [
           "2026-06-05",
@@ -1850,7 +1839,7 @@
         ],
         [
           "2026-06-08",
-          34.5
+          34.4
         ],
         [
           "2026-06-09",
@@ -1878,15 +1867,15 @@
         ],
         [
           "2026-06-17",
-          34.4
+          34.3
         ],
         [
           "2026-06-18",
-          33.3
+          33.2
         ],
         [
           "2026-06-22",
-          33.9
+          33.8
         ],
         [
           "2026-06-23",
@@ -1898,51 +1887,51 @@
         ],
         [
           "2026-06-25",
-          41.7
+          41.6
         ],
         [
           "2026-06-26",
-          43.6
+          43.5
         ],
         [
           "2026-06-29",
-          42.4
+          42.3
         ],
         [
           "2026-06-30",
-          35.1
+          35.3
         ],
         [
           "2026-07-01",
-          35.8
+          35.9
         ],
         [
           "2026-07-02",
-          36.1
+          36.2
         ],
         [
           "2026-07-06",
-          35.4
+          35.5
         ],
         [
           "2026-07-07",
-          28.6
+          28.7
         ],
         [
           "2026-07-08",
-          27.8
+          27.9
         ],
         [
           "2026-07-09",
-          28.4
+          28.5
         ],
         [
           "2026-07-10",
-          26.5
+          26.6
         ],
         [
           "2026-07-13",
-          31.1
+          31.2
         ],
         [
           "2026-07-14",
@@ -1950,99 +1939,99 @@
         ],
         [
           "2026-07-15",
-          28.5
+          28.6
         ],
         [
           "2026-07-16",
-          30.3
+          30.4
         ],
         [
           "2026-07-17",
-          33.2
+          33.3
         ],
         [
           "2026-07-20",
-          31.4
+          31.5
         ],
         [
           "2026-07-21",
-          30.2
+          30.3
         ],
         [
           "2026-07-22",
-          24.8
+          24.9
         ],
         [
           "2026-07-23",
-          30.9
+          31.0
         ],
         [
           "2026-07-24",
-          31.3
+          31.4
         ],
         [
           "2026-07-27",
-          44.1
+          44.2
         ],
         [
           "2026-07-28",
-          39.5
+          39.6
         ],
         [
           "2026-07-29",
-          45.6
+          45.7
         ],
         [
           "2026-07-30",
-          41.2
+          41.3
         ],
         [
           "2026-07-31",
-          38.5
+          38.6
         ],
         [
           "2026-08-03",
-          35.8
+          35.9
         ],
         [
           "2026-08-04",
-          34.3
+          34.2
         ],
         [
           "2026-08-05",
-          30.2
+          30.1
         ],
         [
           "2026-08-06",
-          30.7
+          30.8
         ],
         [
           "2026-08-07",
-          27.1
+          27.2
         ],
         [
           "2026-08-10",
-          31.8
+          31.9
         ],
         [
           "2026-08-11",
-          33.7
+          33.8
         ],
         [
           "2026-08-12",
-          26.7
+          26.8
         ],
         [
           "2026-08-13",
-          24.3
+          24.4
         ],
         [
           "2026-08-14",
-          23.0
+          23.1
         ],
         [
           "2026-08-17",
-          24.0
+          24.1
         ],
         [
           "2026-08-18",
@@ -2054,7 +2043,7 @@
         ],
         [
           "2026-08-20",
-          28.3
+          28.4
         ],
         [
           "2026-08-21",
@@ -2062,7 +2051,7 @@
         ],
         [
           "2026-08-24",
-          30.3
+          30.4
         ],
         [
           "2026-08-25",
@@ -2098,15 +2087,15 @@
         ],
         [
           "2026-09-04",
-          29.4
+          29.3
         ],
         [
           "2026-09-08",
-          30.7
+          30.6
         ],
         [
           "2026-09-09",
-          31.8
+          31.7
         ],
         [
           "2026-09-10",
@@ -2122,7 +2111,7 @@
         ],
         [
           "2026-09-15",
-          36.6
+          36.5
         ],
         [
           "2026-09-16",
@@ -2146,7 +2135,7 @@
         ],
         [
           "2026-09-23",
-          28.2
+          28.1
         ],
         [
           "2026-09-24",
@@ -2154,7 +2143,7 @@
         ],
         [
           "2026-09-25",
-          17.9
+          18.0
         ],
         [
           "2026-09-28",
@@ -2234,7 +2223,7 @@
         ],
         [
           "2026-10-23",
-          31.8
+          31.9
         ],
         [
           "2026-10-26",
@@ -2242,7 +2231,7 @@
         ],
         [
           "2026-10-27",
-          28.6
+          28.7
         ],
         [
           "2026-10-28",
@@ -2250,11 +2239,11 @@
         ],
         [
           "2026-10-29",
-          32.4
+          32.5
         ],
         [
           "2026-10-30",
-          43.1
+          43.2
         ],
         [
           "2026-11-02",
@@ -2262,7 +2251,7 @@
         ],
         [
           "2026-11-03",
-          41.3
+          41.4
         ],
         [
           "2026-11-04",
@@ -2282,7 +2271,7 @@
         ],
         [
           "2026-11-10",
-          87.2
+          87.1
         ],
         [
           "2026-11-11",
@@ -2290,7 +2279,7 @@
         ],
         [
           "2026-11-12",
-          87.4
+          87.3
         ],
         [
           "2026-11-13",
@@ -2370,17 +2359,21 @@
         ],
         [
           "2026-12-11",
-          98.3
+          98.4
+        ],
+        [
+          "2026-12-14",
+          98.5
         ]
       ],
-      "csi_prev": 98.3,
+      "csi_prev": 98.4,
       "key": "nvidia",
       "name": "Nvidia",
       "note": "대차대조표가 아닌 벤더 파이낸싱·보증이 스프레드를 움직인다.",
       "type": "traded"
     },
     {
-      "asof": "2026-12-11",
+      "asof": "2026-12-14",
       "basket": {
         "CRWV": 0.6,
         "ORCL": 0.4
@@ -2418,13 +2411,9 @@
         "ytd_high": 1289.0,
         "ytd_low": 855.0
       },
-      "csi": 94.6,
-      "csi_5d": 96.7,
+      "csi": 94.7,
+      "csi_5d": 97.0,
       "csi_hist": [
-        [
-          "2025-12-01",
-          59.4
-        ],
         [
           "2025-12-02",
           61.8
@@ -2435,7 +2424,7 @@
         ],
         [
           "2025-12-04",
-          71.7
+          71.6
         ],
         [
           "2025-12-05",
@@ -2443,7 +2432,7 @@
         ],
         [
           "2025-12-08",
-          67.3
+          67.2
         ],
         [
           "2025-12-09",
@@ -2451,7 +2440,7 @@
         ],
         [
           "2025-12-10",
-          62.6
+          62.5
         ],
         [
           "2025-12-11",
@@ -2487,7 +2476,7 @@
         ],
         [
           "2025-12-23",
-          78.9
+          78.8
         ],
         [
           "2025-12-24",
@@ -2523,11 +2512,11 @@
         ],
         [
           "2026-01-07",
-          77.8
+          77.7
         ],
         [
           "2026-01-08",
-          76.7
+          76.6
         ],
         [
           "2026-01-09",
@@ -2535,23 +2524,23 @@
         ],
         [
           "2026-01-12",
-          74.5
+          74.4
         ],
         [
           "2026-01-13",
-          72.7
+          72.6
         ],
         [
           "2026-01-14",
-          71.2
+          71.1
         ],
         [
           "2026-01-15",
-          70.8
+          70.7
         ],
         [
           "2026-01-16",
-          66.5
+          66.4
         ],
         [
           "2026-01-20",
@@ -2559,19 +2548,19 @@
         ],
         [
           "2026-01-21",
-          61.5
-        ],
-        [
-          "2026-01-22",
-          61.9
-        ],
-        [
-          "2026-01-23",
           61.4
         ],
         [
+          "2026-01-22",
+          61.8
+        ],
+        [
+          "2026-01-23",
+          61.3
+        ],
+        [
           "2026-01-26",
-          62.1
+          62.0
         ],
         [
           "2026-01-27",
@@ -2579,15 +2568,15 @@
         ],
         [
           "2026-01-28",
-          61.3
+          61.2
         ],
         [
           "2026-01-29",
-          65.6
+          65.5
         ],
         [
           "2026-01-30",
-          67.7
+          67.6
         ],
         [
           "2026-02-02",
@@ -2627,7 +2616,7 @@
         ],
         [
           "2026-02-13",
-          67.6
+          67.5
         ],
         [
           "2026-02-17",
@@ -2667,7 +2656,7 @@
         ],
         [
           "2026-03-02",
-          75.1
+          75.0
         ],
         [
           "2026-03-03",
@@ -2675,7 +2664,7 @@
         ],
         [
           "2026-03-04",
-          78.1
+          78.0
         ],
         [
           "2026-03-05",
@@ -2683,7 +2672,7 @@
         ],
         [
           "2026-03-06",
-          79.3
+          79.2
         ],
         [
           "2026-03-09",
@@ -2695,7 +2684,7 @@
         ],
         [
           "2026-03-11",
-          68.5
+          68.4
         ],
         [
           "2026-03-12",
@@ -2707,7 +2696,7 @@
         ],
         [
           "2026-03-16",
-          68.7
+          68.6
         ],
         [
           "2026-03-17",
@@ -2719,7 +2708,7 @@
         ],
         [
           "2026-03-19",
-          68.7
+          68.6
         ],
         [
           "2026-03-20",
@@ -2727,7 +2716,7 @@
         ],
         [
           "2026-03-23",
-          65.3
+          65.2
         ],
         [
           "2026-03-24",
@@ -2735,7 +2724,7 @@
         ],
         [
           "2026-03-25",
-          65.6
+          65.5
         ],
         [
           "2026-03-26",
@@ -2743,7 +2732,7 @@
         ],
         [
           "2026-03-27",
-          62.0
+          61.9
         ],
         [
           "2026-03-30",
@@ -2763,11 +2752,11 @@
         ],
         [
           "2026-04-06",
-          62.1
+          62.0
         ],
         [
           "2026-04-07",
-          63.3
+          63.2
         ],
         [
           "2026-04-08",
@@ -2775,15 +2764,15 @@
         ],
         [
           "2026-04-09",
-          56.4
+          56.3
         ],
         [
           "2026-04-10",
-          58.5
+          58.4
         ],
         [
           "2026-04-13",
-          64.4
+          64.3
         ],
         [
           "2026-04-14",
@@ -2835,7 +2824,7 @@
         ],
         [
           "2026-04-30",
-          53.3
+          53.2
         ],
         [
           "2026-05-01",
@@ -2867,7 +2856,7 @@
         ],
         [
           "2026-05-12",
-          49.0
+          48.9
         ],
         [
           "2026-05-13",
@@ -2879,7 +2868,7 @@
         ],
         [
           "2026-05-15",
-          49.4
+          49.3
         ],
         [
           "2026-05-18",
@@ -2887,7 +2876,7 @@
         ],
         [
           "2026-05-19",
-          51.3
+          51.2
         ],
         [
           "2026-05-20",
@@ -2895,7 +2884,7 @@
         ],
         [
           "2026-05-21",
-          48.5
+          48.4
         ],
         [
           "2026-05-22",
@@ -2911,7 +2900,7 @@
         ],
         [
           "2026-05-28",
-          43.6
+          43.5
         ],
         [
           "2026-05-29",
@@ -2999,7 +2988,7 @@
         ],
         [
           "2026-06-30",
-          44.4
+          44.3
         ],
         [
           "2026-07-01",
@@ -3015,7 +3004,7 @@
         ],
         [
           "2026-07-07",
-          49.4
+          49.3
         ],
         [
           "2026-07-08",
@@ -3023,7 +3012,7 @@
         ],
         [
           "2026-07-09",
-          59.8
+          59.7
         ],
         [
           "2026-07-10",
@@ -3055,7 +3044,7 @@
         ],
         [
           "2026-07-21",
-          68.2
+          68.1
         ],
         [
           "2026-07-22",
@@ -3063,7 +3052,7 @@
         ],
         [
           "2026-07-23",
-          67.9
+          67.8
         ],
         [
           "2026-07-24",
@@ -3071,7 +3060,7 @@
         ],
         [
           "2026-07-27",
-          76.4
+          76.3
         ],
         [
           "2026-07-28",
@@ -3087,7 +3076,7 @@
         ],
         [
           "2026-07-31",
-          81.9
+          81.8
         ],
         [
           "2026-08-03",
@@ -3127,11 +3116,11 @@
         ],
         [
           "2026-08-14",
-          65.2
+          65.1
         ],
         [
           "2026-08-17",
-          66.8
+          66.7
         ],
         [
           "2026-08-18",
@@ -3147,35 +3136,35 @@
         ],
         [
           "2026-08-21",
-          79.1
+          79.0
         ],
         [
           "2026-08-24",
-          81.6
-        ],
-        [
-          "2026-08-25",
           81.5
         ],
         [
+          "2026-08-25",
+          81.4
+        ],
+        [
           "2026-08-26",
-          82.6
+          82.5
         ],
         [
           "2026-08-27",
-          78.2
+          78.1
         ],
         [
           "2026-08-28",
-          77.1
+          77.0
         ],
         [
           "2026-08-31",
-          69.8
+          69.7
         ],
         [
           "2026-09-01",
-          69.3
+          69.2
         ],
         [
           "2026-09-02",
@@ -3187,7 +3176,7 @@
         ],
         [
           "2026-09-04",
-          64.0
+          63.9
         ],
         [
           "2026-09-08",
@@ -3195,7 +3184,7 @@
         ],
         [
           "2026-09-09",
-          60.7
+          60.6
         ],
         [
           "2026-09-10",
@@ -3211,7 +3200,7 @@
         ],
         [
           "2026-09-15",
-          65.5
+          65.4
         ],
         [
           "2026-09-16",
@@ -3243,11 +3232,11 @@
         ],
         [
           "2026-09-25",
-          48.3
+          48.2
         ],
         [
           "2026-09-28",
-          53.4
+          53.3
         ],
         [
           "2026-09-29",
@@ -3263,15 +3252,15 @@
         ],
         [
           "2026-10-02",
-          50.5
+          50.4
         ],
         [
           "2026-10-05",
-          49.8
+          49.7
         ],
         [
           "2026-10-06",
-          47.0
+          46.9
         ],
         [
           "2026-10-07",
@@ -3283,11 +3272,11 @@
         ],
         [
           "2026-10-09",
-          48.6
+          48.5
         ],
         [
           "2026-10-12",
-          48.2
+          48.1
         ],
         [
           "2026-10-13",
@@ -3295,7 +3284,7 @@
         ],
         [
           "2026-10-14",
-          63.6
+          63.5
         ],
         [
           "2026-10-15",
@@ -3311,11 +3300,11 @@
         ],
         [
           "2026-10-20",
-          65.3
+          65.2
         ],
         [
           "2026-10-21",
-          63.3
+          63.2
         ],
         [
           "2026-10-22",
@@ -3339,7 +3328,7 @@
         ],
         [
           "2026-10-29",
-          82.2
+          82.1
         ],
         [
           "2026-10-30",
@@ -3355,7 +3344,7 @@
         ],
         [
           "2026-11-04",
-          88.2
+          88.1
         ],
         [
           "2026-11-05",
@@ -3379,7 +3368,7 @@
         ],
         [
           "2026-11-12",
-          90.4
+          90.3
         ],
         [
           "2026-11-13",
@@ -3459,17 +3448,21 @@
         ],
         [
           "2026-12-11",
-          94.6
+          94.7
+        ],
+        [
+          "2026-12-14",
+          94.7
         ]
       ],
-      "csi_prev": 94.5,
+      "csi_prev": 94.7,
       "key": "openai",
       "name": "OpenAI",
       "note": "단일종목 CDS 없음. 컴퓨트 파트너(CoreWeave·Oracle) 크레딧으로 전가 — 실측 CDS는 CoreWeave 값.",
       "type": "proxy"
     },
     {
-      "asof": "2026-12-11",
+      "asof": "2026-12-14",
       "basket": {
         "AMZN": 0.3,
         "GOOGL": 0.7
@@ -3491,32 +3484,28 @@
         "ytd_high": 80.0,
         "ytd_low": 67.0
       },
-      "csi": 79.1,
-      "csi_5d": 71.0,
+      "csi": 80.2,
+      "csi_5d": 71.4,
       "csi_hist": [
-        [
-          "2025-12-01",
-          32.9
-        ],
         [
           "2025-12-02",
           31.7
         ],
         [
           "2025-12-03",
-          28.6
+          28.5
         ],
         [
           "2025-12-04",
-          27.7
+          27.6
         ],
         [
           "2025-12-05",
-          25.5
+          25.4
         ],
         [
           "2025-12-08",
-          27.2
+          27.1
         ],
         [
           "2025-12-09",
@@ -3524,31 +3513,31 @@
         ],
         [
           "2025-12-10",
-          23.4
+          23.3
         ],
         [
           "2025-12-11",
-          25.3
-        ],
-        [
-          "2025-12-12",
           25.2
         ],
         [
+          "2025-12-12",
+          25.1
+        ],
+        [
           "2025-12-15",
-          27.4
+          27.3
         ],
         [
           "2025-12-16",
-          27.5
+          27.4
         ],
         [
           "2025-12-17",
-          29.0
+          28.9
         ],
         [
           "2025-12-18",
-          26.5
+          26.4
         ],
         [
           "2025-12-19",
@@ -3556,11 +3545,11 @@
         ],
         [
           "2025-12-22",
-          21.7
+          21.6
         ],
         [
           "2025-12-23",
-          12.7
+          12.8
         ],
         [
           "2025-12-24",
@@ -3580,7 +3569,7 @@
         ],
         [
           "2025-12-31",
-          12.1
+          12.2
         ],
         [
           "2026-01-02",
@@ -3592,11 +3581,11 @@
         ],
         [
           "2026-01-06",
-          11.2
+          11.3
         ],
         [
           "2026-01-07",
-          10.2
+          10.3
         ],
         [
           "2026-01-08",
@@ -3604,11 +3593,11 @@
         ],
         [
           "2026-01-09",
-          7.7
+          7.8
         ],
         [
           "2026-01-12",
-          5.5
+          5.6
         ],
         [
           "2026-01-13",
@@ -3620,7 +3609,7 @@
         ],
         [
           "2026-01-15",
-          6.8
+          6.9
         ],
         [
           "2026-01-16",
@@ -3636,7 +3625,7 @@
         ],
         [
           "2026-01-22",
-          7.8
+          7.7
         ],
         [
           "2026-01-23",
@@ -3656,7 +3645,7 @@
         ],
         [
           "2026-01-29",
-          8.0
+          7.9
         ],
         [
           "2026-01-30",
@@ -3704,7 +3693,7 @@
         ],
         [
           "2026-02-17",
-          32.7
+          32.8
         ],
         [
           "2026-02-18",
@@ -3736,7 +3725,7 @@
         ],
         [
           "2026-02-27",
-          36.6
+          36.7
         ],
         [
           "2026-03-02",
@@ -3748,15 +3737,15 @@
         ],
         [
           "2026-03-04",
-          36.2
+          36.3
         ],
         [
           "2026-03-05",
-          37.5
+          37.6
         ],
         [
           "2026-03-06",
-          38.5
+          38.6
         ],
         [
           "2026-03-09",
@@ -3788,7 +3777,7 @@
         ],
         [
           "2026-03-18",
-          36.5
+          36.6
         ],
         [
           "2026-03-19",
@@ -3808,7 +3797,7 @@
         ],
         [
           "2026-03-25",
-          41.8
+          41.9
         ],
         [
           "2026-03-26",
@@ -3824,39 +3813,39 @@
         ],
         [
           "2026-03-31",
-          53.6
+          53.5
         ],
         [
           "2026-04-01",
-          49.3
+          49.2
         ],
         [
           "2026-04-02",
-          49.8
+          49.7
         ],
         [
           "2026-04-06",
-          48.3
+          48.2
         ],
         [
           "2026-04-07",
-          46.7
+          46.6
         ],
         [
           "2026-04-08",
-          42.8
+          42.7
         ],
         [
           "2026-04-09",
-          41.6
+          41.5
         ],
         [
           "2026-04-10",
-          40.6
+          40.5
         ],
         [
           "2026-04-13",
-          38.4
+          38.3
         ],
         [
           "2026-04-14",
@@ -3864,19 +3853,19 @@
         ],
         [
           "2026-04-15",
-          30.9
+          30.8
         ],
         [
           "2026-04-16",
-          29.9
+          29.8
         ],
         [
           "2026-04-17",
-          28.9
+          28.8
         ],
         [
           "2026-04-20",
-          28.9
+          28.8
         ],
         [
           "2026-04-21",
@@ -3884,11 +3873,11 @@
         ],
         [
           "2026-04-22",
-          23.1
+          23.0
         ],
         [
           "2026-04-23",
-          24.2
+          24.1
         ],
         [
           "2026-04-24",
@@ -3896,11 +3885,11 @@
         ],
         [
           "2026-04-27",
-          20.7
+          20.6
         ],
         [
           "2026-04-28",
-          22.4
+          22.3
         ],
         [
           "2026-04-29",
@@ -3908,7 +3897,7 @@
         ],
         [
           "2026-04-30",
-          29.6
+          29.5
         ],
         [
           "2026-05-01",
@@ -4004,7 +3993,7 @@
         ],
         [
           "2026-06-04",
-          22.6
+          22.5
         ],
         [
           "2026-06-05",
@@ -4016,7 +4005,7 @@
         ],
         [
           "2026-06-09",
-          25.3
+          25.2
         ],
         [
           "2026-06-10",
@@ -4032,7 +4021,7 @@
         ],
         [
           "2026-06-15",
-          24.6
+          24.5
         ],
         [
           "2026-06-16",
@@ -4040,7 +4029,7 @@
         ],
         [
           "2026-06-17",
-          27.2
+          27.1
         ],
         [
           "2026-06-18",
@@ -4048,11 +4037,11 @@
         ],
         [
           "2026-06-22",
-          33.8
+          33.7
         ],
         [
           "2026-06-23",
-          34.3
+          34.2
         ],
         [
           "2026-06-24",
@@ -4060,7 +4049,7 @@
         ],
         [
           "2026-06-25",
-          35.9
+          35.8
         ],
         [
           "2026-06-26",
@@ -4080,31 +4069,31 @@
         ],
         [
           "2026-07-02",
-          32.9
+          32.8
         ],
         [
           "2026-07-06",
-          30.2
+          30.1
         ],
         [
           "2026-07-07",
-          29.4
+          29.3
         ],
         [
           "2026-07-08",
-          30.7
+          30.6
         ],
         [
           "2026-07-09",
-          30.9
+          30.8
         ],
         [
           "2026-07-10",
-          31.8
+          31.7
         ],
         [
           "2026-07-13",
-          32.2
+          32.1
         ],
         [
           "2026-07-14",
@@ -4112,11 +4101,11 @@
         ],
         [
           "2026-07-15",
-          29.3
+          29.2
         ],
         [
           "2026-07-16",
-          35.4
+          35.3
         ],
         [
           "2026-07-17",
@@ -4132,7 +4121,7 @@
         ],
         [
           "2026-07-22",
-          33.0
+          32.9
         ],
         [
           "2026-07-23",
@@ -4156,7 +4145,7 @@
         ],
         [
           "2026-07-30",
-          53.2
+          53.1
         ],
         [
           "2026-07-31",
@@ -4164,7 +4153,7 @@
         ],
         [
           "2026-08-03",
-          40.0
+          39.9
         ],
         [
           "2026-08-04",
@@ -4220,7 +4209,7 @@
         ],
         [
           "2026-08-21",
-          51.8
+          51.7
         ],
         [
           "2026-08-24",
@@ -4240,7 +4229,7 @@
         ],
         [
           "2026-08-28",
-          31.8
+          31.7
         ],
         [
           "2026-08-31",
@@ -4268,7 +4257,7 @@
         ],
         [
           "2026-09-09",
-          27.9
+          28.0
         ],
         [
           "2026-09-10",
@@ -4296,7 +4285,7 @@
         ],
         [
           "2026-09-18",
-          21.3
+          21.4
         ],
         [
           "2026-09-21",
@@ -4356,7 +4345,7 @@
         ],
         [
           "2026-10-09",
-          28.5
+          28.6
         ],
         [
           "2026-10-12",
@@ -4376,7 +4365,7 @@
         ],
         [
           "2026-10-16",
-          32.3
+          32.4
         ],
         [
           "2026-10-19",
@@ -4452,7 +4441,7 @@
         ],
         [
           "2026-11-12",
-          67.9
+          67.8
         ],
         [
           "2026-11-13",
@@ -4524,7 +4513,7 @@
         ],
         [
           "2026-12-09",
-          73.4
+          73.3
         ],
         [
           "2026-12-10",
@@ -4532,26 +4521,26 @@
         ],
         [
           "2026-12-11",
-          79.1
+          79.2
+        ],
+        [
+          "2026-12-14",
+          80.2
         ]
       ],
-      "csi_prev": 77.8,
+      "csi_prev": 79.2,
       "key": "anthropic",
       "name": "Anthropic",
       "note": "단일종목 CDS 없음. 리스 백스톱 제공자(Alphabet·Amazon) 크레딧으로 전가.",
       "type": "proxy"
     }
   ],
-  "generated_at": "2026-12-14T07:43:17+09:00",
+  "generated_at": "2026-12-15T07:43:21+09:00",
   "macro": {
-    "asof": "2026-12-10",
-    "bbb_oas_bp": 121.0,
-    "percentile_2y": 0.934,
+    "asof": "2026-12-11",
+    "bbb_oas_bp": 124.0,
+    "percentile_2y": 0.946,
     "series": [
-      [
-        "2025-12-15",
-        102.0
-      ],
       [
         "2025-12-16",
         103.0
@@ -5587,12 +5576,16 @@
       [
         "2026-12-10",
         121.0
+      ],
+      [
+        "2026-12-11",
+        124.0
       ]
     ]
   },
   "measured": [
     {
-      "age_days": 38,
+      "age_days": 39,
       "alert": false,
       "alert_bp": 300.0,
       "baselines": [
@@ -5682,7 +5675,7 @@
       "to_alert": 2.0
     },
     {
-      "age_days": 38,
+      "age_days": 39,
       "alert": false,
       "alert_bp": 1289.0,
       "baselines": [
