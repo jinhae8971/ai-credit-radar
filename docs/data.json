@@ -1,6 +1,13 @@
 {
-  "asof": "2026-12-14",
+  "asof": "2026-12-15",
   "candidates": [
+    {
+      "bp_hint": null,
+      "entity": "Anthropic",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSVg0UlR5alVKY2VfRjVac3pGMEwtb3B3Y0dNVVlzZ2VtdmxYMTVCNnd0bXRJR2ZqWUxCRDNmMFhmei1NWkRMNVhoQ1lQeHZuVVJuVTdUTm5CcmpJWVJXNVloSjh1dmh6TEJfSVVtREVfRmRXdTVMeUFZcFozd0JITnRYVV82Umt0SUsyeEtOWXhfUXppMkk5Yy1yb2NqTFozYjRTTmtKUHRsZDZGVVhFeGM4Q3Q4ZnF3VW5XVzR4c2kwbzVYWlhmcDlMVFVxOFR2WlVyTkdpMWZaX0NMUjY2QnFUVUlVQQ?oc=5",
+      "published": "Tue, 15 Dec 2026 11:35:05 GMT",
+      "title": "AI's Debt-Funded Boom: Can Big Tech Investments Pay Off? - Forbes Middle East"
+    },
     {
       "bp_hint": null,
       "entity": "Anthropic",
@@ -32,16 +39,9 @@
     {
       "bp_hint": null,
       "entity": "Anthropic",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOEMzVEtMYXVkVnZua05OUUpkRjRGU2NyalFXR0doZVZza0FFUi04RTFvSTJORl9YdjBGa3FtTzBoNlpSTEZOMndqZUZObmVxMW9Ub1kxYVlzMVh1akZjdlBXRC15SXpYa3RyQXlHc1pSZE5NbVlUb3ZyeGFrYXB3Ql96blFkX2F6X1VNc1dfN2F0NlNnbnJad1ZFaFkxWjkxTXg1ajhfZG5pbEsxbnRqZ0hZbjU0VmxydTRrZEVpSTdxN3dUcndQZFMtYlZwR05XY1ViRllaVQ?oc=5",
-      "published": "Mon, 14 Dec 2026 15:20:36 GMT",
-      "title": "The AI Data Center Crisis: Why Nscale Paused Its Project for Anthropic - UA.NEWS"
-    },
-    {
-      "bp_hint": null,
-      "entity": "Anthropic",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWHBYSzVZeGd2Nk1DMm91WGpqSTZsUjNfNlAxYTlpMllWVmItcDBwSklkeXFTZTY2dzZvejA2R1FCcU1XMzkycWtjdVEyR0g3VWJDTDAwLWMySUQ1Nl9RdU1SajRoODZjSFR0RjdtbFpYLW82SkpLX1o0TmJYZi1SZGtLLURJTHdjaEN1d1MtXzBTN3FuLWdCR1YxSXRmSy1Rb0IteWRWWEZ6YzJQMFNlclZBVHNEbE1TRDVXZ3VZNW1VZXRRMXBNVk5sakU2Zw?oc=5",
-      "published": "Wed, 09 Dec 2026 13:10:16 GMT",
-      "title": "Why Are AI Credit Markets Pricing Hyperscaler and Chipmaker Default Risk So Differently? - Disruption Banking"
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS1lDZGZ2Mm1iWHZFOVI5a2YxSER3MExzQzhDbG5rRmxoWV9USUpwcURtNGVRdnRrdnI5TGtCMEpYX09ySlBFazdQdlp2dU9Sd3RBYTJHRU1OSXZTeEgyZkNrekZnQ1htUlZQNExVVzBYUDNud0hOYjRZSkVkWHhxd2lnQzlNYUFPWUFkV0Z0bnJmYjcyWTk0bnZlQQ?oc=5",
+      "published": "Wed, 09 Dec 2026 17:45:48 GMT",
+      "title": "Oracle’s $664 Billion Backlog Isn’t IOUs—$75 Billion Is Already Prepaid or Customer-Supplied - Yahoo Finance"
     },
     {
       "bp_hint": null,
@@ -67,16 +67,16 @@
     {
       "bp_hint": null,
       "entity": "Nvidia",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSlRReWYxUmtlQjJxY3RRWHVRaDZ3TFpncTRIV0d4M011cmxfaHFYSDJCdkI1RF94NlViV0VJZ3lCSk55R005M2NVNDc3SzlXMWc3bzhCQ3BoQy1kQ2pmUkp3eGR3RmtMeTF4dXpzZmNia2t1VmxpdWhXZGlnaVFjRi1EY1k2T0FuS3Z4a2ZwdHBNSm5obU90THlTYw?oc=5",
-      "published": "Thu, 10 Dec 2026 15:45:58 GMT",
-      "title": "After CoreWeave Halved in 3 Months This Wall Street Analyst Says It Will Triple in Price - Yahoo Finance"
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ncTJUZ3RmcmRlZFB1SlFmMFE1bUN4bVpjQlVocUc4QTFMMDdqUU03d3Y1emRXY3BLVXBCV1lGVklBYVNiTlVWLWozN2dOWk92a2VkTGsxeUNpYllzdmVmWjZkSGJNclVDeW9YeDR1ZW1RbXlQS09j?oc=5",
+      "published": "Wed, 09 Dec 2026 12:58:59 GMT",
+      "title": "Analysts see rising odds of Nvidia credit downgrade as governance crisis deepens - Quartz"
     },
     {
       "bp_hint": null,
       "entity": "Nvidia",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ncTJUZ3RmcmRlZFB1SlFmMFE1bUN4bVpjQlVocUc4QTFMMDdqUU03d3Y1emRXY3BLVXBCV1lGVklBYVNiTlVWLWozN2dOWk92a2VkTGsxeUNpYllzdmVmWjZkSGJNclVDeW9YeDR1ZW1RbXlQS09j?oc=5",
-      "published": "Wed, 09 Dec 2026 12:58:59 GMT",
-      "title": "Analysts see rising odds of Nvidia credit downgrade as governance crisis deepens - Quartz"
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRHAydm5vcE5YckROSnJkbWd1NEhkS0hKenRZUFRyTEk0RVVuTnc5dDltQ29tY1FjT0VOd0p6OFN6ODRXdG9EanV4MkJaX05HQWRybHJ3UkNGNkNPWVhyY1BzZnlTM2hQOTJmR2pfV1pFTy1yWlZjN3F4VWVrRkdWbzFjcFVDRDJXVnUxQmo1VmZReEl3bmFjbVZ3b0RVbWc4eDNLZ0RCMzhwNmJGM1NXZmNOcjJyenBmbmJvb2ZZYUxjMWhqRkhDVXl4ZXI?oc=5",
+      "published": "Tue, 08 Dec 2026 21:22:07 GMT",
+      "title": "Nvidia's AA Rating Faces Downgrade Risk Amid Jensen Huang Controversy - TradingView"
     },
     {
       "bp_hint": null,
@@ -109,23 +109,23 @@
     {
       "bp_hint": null,
       "entity": "OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxON0lNaW14NTNhVGxGSk5SaFBoU2VlUWFMelJZSGY4WUZHOEN3MHZWT1RfSmUxRTF5RVR3VVF5anhNX2tQYVZRazVMQ2Z2bDJhN3hZNWRpdUxGQy1sUHZjZ1B5b2ZwakJyN1J3VXpTRm40LVRmaWF6NW5Gc25WRlR1WkZPYnhMeTZKTGxFZ0NzYVdVNGhKSUo3TzdLOEhFdw?oc=5",
-      "published": "Tue, 08 Dec 2026 13:39:05 GMT",
-      "title": "Amid OpenAI’s Slowdown, Oracle Stock Looks Unappealing - Yahoo Finance"
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcl9NNjR3ZThyUGN4bGlTU3hyRHpKWWU5Qlh2WkVsMzhwbzlFYWg4UVIyWFNFTmFmM3VjTGpNcjhzV0xVdlF2VGE0ODhCcVIwc1A1dFEwei1CQnhkS21rcU80VnhJVm9aYlBIZzBZNVQ3WFlPd25jeldjX2xxUk5yWlBtLXJSQk9GV2p6aHNhcFV6bEVEd09J?oc=5",
+      "published": "Mon, 14 Dec 2026 19:10:29 GMT",
+      "title": "SoftBank (TSE:9984) Stock May Be 27% Undervalued As Credit Risk Climbs - Yahoo Finance"
     },
     {
       "bp_hint": null,
       "entity": "OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPR09wOTRPTEhkVGN4Zjg0VFpIT0dySXQyVmRoYVBsUVFOWVIyVkxRNnBmcG8xcGxLbVlLQUhneFRuaEFWSkJGZDFxOXBMM0VycHdLY1NLT1BSN0VxallqSWpjaEZyOExqS0wtaW5lMnJJektWb2ZPSkktMjJ2TUJEODBoVXVRTE95d0FXenF1U2V1XzZ1MkkwSkNyMDJtLVNwTl9NZDZkd3JCZXhGWllxQ3c4MVYwOEF3WFB0a1hscDhpUDRPYTZkS1pPci01TXNWSjBDVlRNbVE?oc=5",
-      "published": "Mon, 14 Dec 2026 04:11:00 GMT",
-      "title": "SoftBank CDS Risk Hits 17-Year High as Market Draws Lehman Brothers Comparison - TradingView"
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOG9qNTk0Uk1oREZMV3MydHhkQnQwM1d0Z0hhT2VQMnFNRl9yNklFaERRc1FqWDJWMUZZV09BQm05R1JzSkV3LU9zdDhobnl0dHJqc2RZc1c5bnVSYjFjSEhKdkowVTdlRlZQM3VLMHFsSDJreng3QlF5d2VkdEZJUElvczA?oc=5",
+      "published": "Mon, 14 Dec 2026 07:01:38 GMT",
+      "title": "SoftBank bet the house on AI. Now its gamble is under threat - Financial Times"
     },
     {
-      "bp_hint": null,
+      "bp_hint": 600.0,
       "entity": "OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZGo2SDhhRkJ2emZPR3Zld0U5S1VTX3FrRmU2MVpUcWRYTmE5NDB6Tk5jT3pRQ3BWWGx1c1ZieWc5RTY1aU5xeDM2b3BHT0piRm9VS3JRMTl6U3RDRzNFX0Z2eDJwdjl5bVpCOHJBMDlEdlFzRFZ4NVJpbEw0OGFMclR3a1JVOWpfdy1hRUVPYU9jYWhOVmdkNjN0QQ?oc=5",
-      "published": "Tue, 08 Dec 2026 15:12:44 GMT",
-      "title": "SoftBank’s Credit Risk Hits a 17-Year High as OpenAI Revenue Stalls - Gadget Review"
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTElhdW5hdTFlNzdCd3dDR1RCX1FILVdPYjVMX210THlJRWNVRU9MNnJXQjMybFNuTGZXRFZrcGFSMTZ1V0dyQ3BJY0J3NUZXQ0pyLXdXUEpaeHVVM2N2bmtZOWJDUVQ0UHpMMXg2YnE5MWxJeDNPUlFqbEY0b0pucjlTbDNQb2s1WHdfQmlwQ3ZlUFNUcFNHQTNKT1BXemxiNmRuOHRGb01XUjd5VWVQMkYwUjlWMHhOd01VSExORzViV1UzY0xabF82VmE3Ujl3Q2Q2YjJZdTZIZk9raDdz?oc=5",
+      "published": "Mon, 14 Dec 2026 22:00:00 GMT",
+      "title": "Weekly Recap: SoftBank's CDS spread tops 600 basis points and bond spread hits record - TradingView"
     },
     {
       "bp_hint": null,
@@ -170,10 +170,10 @@
       "title": "Oracle’s credit default swap spread doubles to 400 basis points in three months - PrimeXBT"
     }
   ],
-  "candidates_date": "2026-12-15",
+  "candidates_date": "2026-12-16",
   "entities": [
     {
-      "asof": "2026-12-14",
+      "asof": "2026-12-15",
       "basket": {
         "ORCL": 1.0
       },
@@ -230,13 +230,9 @@
         "ytd_high": 298.0,
         "ytd_low": 145.0
       },
-      "csi": 95.3,
-      "csi_5d": 96.7,
+      "csi": 96.9,
+      "csi_5d": 96.4,
       "csi_hist": [
-        [
-          "2025-12-02",
-          63.5
-        ],
         [
           "2025-12-03",
           63.2
@@ -1272,6 +1268,10 @@
         [
           "2026-12-14",
           95.3
+        ],
+        [
+          "2026-12-15",
+          96.9
         ]
       ],
       "csi_prev": 95.3,
@@ -1281,7 +1281,7 @@
       "type": "traded"
     },
     {
-      "asof": "2026-12-14",
+      "asof": "2026-12-15",
       "basket": {
         "NVDA": 1.0
       },
@@ -1322,13 +1322,9 @@
         "ytd_high": 139.0,
         "ytd_low": 42.0
       },
-      "csi": 98.5,
-      "csi_5d": 98.6,
+      "csi": 98.3,
+      "csi_5d": 98.3,
       "csi_hist": [
-        [
-          "2025-12-02",
-          33.6
-        ],
         [
           "2025-12-03",
           33.9
@@ -2364,16 +2360,20 @@
         [
           "2026-12-14",
           98.5
+        ],
+        [
+          "2026-12-15",
+          98.3
         ]
       ],
-      "csi_prev": 98.4,
+      "csi_prev": 98.5,
       "key": "nvidia",
       "name": "Nvidia",
       "note": "대차대조표가 아닌 벤더 파이낸싱·보증이 스프레드를 움직인다.",
       "type": "traded"
     },
     {
-      "asof": "2026-12-14",
+      "asof": "2026-12-15",
       "basket": {
         "CRWV": 0.6,
         "ORCL": 0.4
@@ -2411,13 +2411,9 @@
         "ytd_high": 1289.0,
         "ytd_low": 855.0
       },
-      "csi": 94.7,
-      "csi_5d": 97.0,
+      "csi": 95.3,
+      "csi_5d": 96.7,
       "csi_hist": [
-        [
-          "2025-12-02",
-          61.8
-        ],
         [
           "2025-12-03",
           62.9
@@ -3453,6 +3449,10 @@
         [
           "2026-12-14",
           94.7
+        ],
+        [
+          "2026-12-15",
+          95.3
         ]
       ],
       "csi_prev": 94.7,
@@ -3462,7 +3462,7 @@
       "type": "proxy"
     },
     {
-      "asof": "2026-12-14",
+      "asof": "2026-12-15",
       "basket": {
         "AMZN": 0.3,
         "GOOGL": 0.7
@@ -3484,13 +3484,9 @@
         "ytd_high": 80.0,
         "ytd_low": 67.0
       },
-      "csi": 80.2,
-      "csi_5d": 71.4,
+      "csi": 79.8,
+      "csi_5d": 73.1,
       "csi_hist": [
-        [
-          "2025-12-02",
-          31.7
-        ],
         [
           "2025-12-03",
           28.5
@@ -4526,16 +4522,20 @@
         [
           "2026-12-14",
           80.2
+        ],
+        [
+          "2026-12-15",
+          79.8
         ]
       ],
-      "csi_prev": 79.2,
+      "csi_prev": 80.2,
       "key": "anthropic",
       "name": "Anthropic",
       "note": "단일종목 CDS 없음. 리스 백스톱 제공자(Alphabet·Amazon) 크레딧으로 전가.",
       "type": "proxy"
     }
   ],
-  "generated_at": "2026-12-15T07:43:21+09:00",
+  "generated_at": "2026-12-16T00:23:59+09:00",
   "macro": {
     "asof": "2026-12-11",
     "bbb_oas_bp": 124.0,
@@ -5585,7 +5585,7 @@
   },
   "measured": [
     {
-      "age_days": 39,
+      "age_days": 40,
       "alert": false,
       "alert_bp": 300.0,
       "baselines": [
@@ -5675,7 +5675,7 @@
       "to_alert": 2.0
     },
     {
-      "age_days": 39,
+      "age_days": 40,
       "alert": false,
       "alert_bp": 1289.0,
       "baselines": [
