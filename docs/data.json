@@ -1,19 +1,19 @@
 {
-  "asof": "2026-12-28",
+  "asof": "2026-12-29",
   "candidates": [
+    {
+      "bp_hint": null,
+      "entity": "Anthropic",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xVnRuNmNUdk9WZzVJOXhnNGQxZVV6aG1hMGhla1FBbHVZa0puNDl0ek5acDNwRXZwNUh2QTBnV0tHdXhqTEtMTnFJTkdDTDgxZjhyODhfZE5PVzF2ck4wQWVn?oc=5",
+      "published": "Sat, 26 Dec 2026 02:30:04 GMT",
+      "title": "Anthropic share price hits all-time high; South Korean investors net buy 345.9 billion won - 재경일보"
+    },
     {
       "bp_hint": null,
       "entity": "Anthropic",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pc2lhYi1TNHRGY1lqX1hZakIzbktBOHdaV2dHOFNUX0o3aHl5Y0k0UzVteWlneWI0SjZPWUpHWC1tdzdhclItdzBNVXI3clo3MThSaXV0c21mQ2hiVjV4bGZaWVl1T19qRmgtYWpVZzd1eXM4X1E?oc=5",
       "published": "Wed, 23 Dec 2026 03:05:00 GMT",
       "title": "Musk Warns AI Infrastructure Financing Is Nearing a Breaking Point: If Even Meta Struggles to Borrow, Other Companies Have Even Less Hope - BigGo Finance"
-    },
-    {
-      "bp_hint": null,
-      "entity": "CoreWeave",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOa3Y2OVZzck9nXzdrUkU5ZkJVTzl0VGd4cFNmOHBwLXRhY0NYeGY3UnEyeHBHVllPRmlUM0NwNTRUenVSRXJnYVRvS3dyaW1PblllamlaWjFCa29uenhSN0hhUC1mUzVkTzlwaFZGQTNkR0ZvTGd6dk1TUTFJVzBNdlBIcVlxUkI1bWd2YVUtVUhMQkdBOWJadUl3TWxYMjMxclFRNnNNYjdBRW5SU3lRVW13VEtIREhmalFwRUtpYk1VaklZS0JQVEFoaUdSZlE0aW51bjhPU05TWFZRWEN3VHZncWZtZzZsMXktLWM1UnBGdXkxZTQtelhoNNIBgAJBVV95cUxON1dkNW5URVFkcEh3dkZiQ0JMd1d0M0JiM2tWRG1jN0V2Z3FSOHBlU1l4Tm5OWC1fN0tPTW1LcG53NEhBbnZydUo4YWVLVEhhc1ZlbDNXY044LUhLMWJNd2YzUjZvMFY4bmlQbkxmWkxKTkRIT09oTXhrS0xvdExrZnB0Y1RaeDk3cWExNllzSWF4dVE3SDhRWi05RlphVWtIaURZekl6Q1FOS3NUNWNSZV9WTm51dnF0Z3FDOVByUF9FVXphRVBiSGRkRExtVHBySGpHeVR2YUJlcTgtcThOTTZpUFFqaHBlcHBicUlIUzNXbkNhcklPUHB3MWdrRFVm?oc=5",
-      "published": "Tue, 22 Dec 2026 07:12:27 GMT",
-      "title": "CoreWeave CDS spread narrows 147 bps in a week to 1,147 bps; Oracle, Nvidia credit concerns ease further - Moneycontrol.com"
     },
     {
       "bp_hint": null,
@@ -45,13 +45,6 @@
     },
     {
       "bp_hint": null,
-      "entity": "CoreWeave",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc2pxRkE3d1VZckx6dFJDX1oyLWRxOENfaFJ5NUk2NUZaMi1wbElidDBYUVRnZ1B4RjFtSXBsRU1FRk5PVEpkTGpZTTN3cVYyN3FCbnYyVkhIWTRhVEhCVXcwU3BMQm9VbjU0ZTk1Z0ZoRFQ2TXYtUGFVVVd6ZDRxQTJHZV96cktxeHNXMEJsQk8tNTFOMGItaU5KTFRDM28?oc=5",
-      "published": "Tue, 22 Dec 2026 17:16:37 GMT",
-      "title": "Why is CoreWeave stock sliding today? - Investing.com"
-    },
-    {
-      "bp_hint": null,
       "entity": "Nvidia",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR3RkdGl1UzRPZVNBRnBMa3NtczVaYlR3UUcwak8xbXlBeWMwNFJXVEFIVkhTUGcyaThVQXhCNHRYV1RLU1cxOXpkZm1JcTF6N2M1NVo5MG9TbkFXaFpjQ3dJWm5Scnk3bmFQT25oNUtSYXMyVmtjS3ZEUjQ2ZS1IOUFydzJmbzducUg3akttZUh3ci1URnpVU2FwNmZoQQ?oc=5",
       "published": "Mon, 28 Dec 2026 17:36:51 GMT",
@@ -60,44 +53,30 @@
     {
       "bp_hint": null,
       "entity": "Nvidia",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZmxPbkNfZW1ZVnhfdkJPa3hhdzNWeGMtR2R3dWx1UVJuaGIwNF9GR1VrZzZxVGdQc1liRG5iOXpBRTlxMVRORnlCOFpKNzVSS0w4Vy05TmRvSnB5NlZqMzlGOG9PaV9pRXVVN0ZUZzVKbFg2cmVTYkRHbURoYUhvQzdLWUE0aTV2N09vTTRiY1p2eDd3LXdxeHB2dFE?oc=5",
-      "published": "Tue, 22 Dec 2026 18:07:48 GMT",
-      "title": "Nvidia Hit With Credit Downgrade Over Export Controls - Yahoo Finance"
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU0dxMzhkdllGVTYyRnZUZktSME9wdlhQZjRSZkVicjBzbWttZ0dna2lTZzRjT0h4cFJzeWJlU2FjamdmV25jLVVENFhrNGt6MVR3ZHdIYy1wTHhxVzhNZWg3dmdEZ2RrNDZzVVhmOUk4ODFUVGNhc0JGYmx0Sm4wcmk5eTc4TDhMWWNfbTBibV9QcE0?oc=5",
+      "published": "Sun, 27 Dec 2026 22:58:13 GMT",
+      "title": "Oracle, Meta, Nvidia CDS Hit Records as AI Hedging Jumps Sixfold - AI Weekly"
     },
     {
       "bp_hint": null,
       "entity": "Nvidia",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQazY3N216czNlLVBOMEF1Znl5QVhqYXJfWmJKaC1aX1VRdWo5d2tsWWs0S0xkMFhEWmdDSG1WZEFTbWtKa3E4MlphWmZCeUN5c2dkR2RPZGZTdWdQU1NGcWdFV05rRmVpX2JFQkxDWEZ0WG9qS3RabWt2WTRGTHMyTVdrRC1RN28?oc=5",
-      "published": "Tue, 22 Dec 2026 20:09:00 GMT",
-      "title": "S&P Lowers Nvidia's Credit Rating One Notch - Newser"
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdGFjaDJYeHdPUXV4Skk2X3hXeHRiNTJ0R3JiN0RTemdRUDhfT2dfa180cTlwcENzYkxGSUlISUFoYlB1M21sOTZwOWZhaUlLZ2s3VlJaNkU0bEZJZmpoMkNHMnVrNGVNNVY1eFZpVVdudnRuZjVVTlgtM2ZIYTkySE9iUm9mMy0wcVhFaFFOVmNocVN5dXhSVkt6OGtLemZTTzRya05Mb25zQQ?oc=5",
+      "published": "Mon, 28 Dec 2026 00:46:58 GMT",
+      "title": "Wall Street Is Paying Record Prices to Insure Nvidia and Oracle Debt - CryptoRank"
     },
     {
       "bp_hint": null,
       "entity": "OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT0lpM252ckJFakNfOW9YX0hnbENkZVkxYVA4a1B3cElvMjZReWlKNFFXckw1MjczNUdyOWJBTkNmVGtoVm5WemFhZE9kVjlkU0YzdTFJWndpbjg5UHNaUjRMa1lKcnlqekdTbUo2cUxYd2o1N3U1OUlqd053ZzhMU3RkdE5sX3RkV0RzWmo5NFFmdmgyMmtKMGtYVjJlQ1F1OUpfN0dOQ1p6cVduYkwwUkNlUU9HMWU1MzNQODJUbmhPV0g2bnlUZGNmNVB5NmdwLXBFVXBIdw?oc=5",
-      "published": "Mon, 28 Dec 2026 00:50:00 GMT",
-      "title": "AI Giants’ CDS Prices Hit Records as Debt-Funded Expansion Fuels Risk Concerns - TradingView"
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91X3NNWXRWOExvTDZNQUk3LXQxVEk5VkN4WXhMRDY3TXRBQy1UNnE5M2N3MDlpLV9FdmM4NW11YXVDTHVidzF2Qi1TOA?oc=5",
+      "published": "Tue, 29 Dec 2026 08:20:10 GMT",
+      "title": "AI Fears Spread as Big Tech Default-Insurance Costs Hit Records - 매일경제"
     },
     {
       "bp_hint": null,
       "entity": "OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZMWp0LVN2NXFIYi1fS3pMWERNd184ckMtaHo3bEdHV3JGX3FIbEhpMXZMQXo5enRLM1B6WUI3MlhmbVRHS3hWSnE3RFlJMFV4cjZB?oc=5",
-      "published": "Sat, 26 Dec 2026 10:44:32 GMT",
-      "title": "Masayoshi Son Navigates an Extremely Precarious High-Stakes Situation - 36Kr"
-    },
-    {
-      "bp_hint": null,
-      "entity": "OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcE1XZllxVHBaTUdFSGw4bjFWZkZSenNwdGFMWm9odmFJVDl3WUwwdVhaUUYtRHRlMlhEaGF0elkzVzltR0hUZ1JYb3pEWEp5R0ZJangxbU5tdWdIb2czSmZkdDVKcHFwekNQZkJHUmZMTTFVQ0o0TUcxcEh0Qm5NM1Fsc2FXc01tQVdoclRtRzhJbURLZnc?oc=5",
-      "published": "Mon, 28 Dec 2026 14:46:01 GMT",
-      "title": "Morgan Stanley Sees AI Debt Issuance Hitting $940 Billion In 2027 - Dataconomy"
-    },
-    {
-      "bp_hint": null,
-      "entity": "OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU0dxMzhkdllGVTYyRnZUZktSME9wdlhQZjRSZkVicjBzbWttZ0dna2lTZzRjT0h4cFJzeWJlU2FjamdmV25jLVVENFhrNGt6MVR3ZHdIYy1wTHhxVzhNZWg3dmdEZ2RrNDZzVVhmOUk4ODFUVGNhc0JGYmx0Sm4wcmk5eTc4TDhMWWNfbTBibV9QcE0?oc=5",
-      "published": "Sun, 27 Dec 2026 22:58:13 GMT",
-      "title": "Oracle, Meta, Nvidia CDS Hit Records as AI Hedging Jumps Sixfold - AI Weekly"
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DRE82eHZmSXNxQTJFVlBreXdBMU0zNmFPbDZkVHU2SEx5dXlrY09tTld5SS1iRUhBNlc4NmFFMUdNTnNkM1AxTDgtdXdJR2pJSW5hQzhmNkY?oc=5",
+      "published": "Mon, 28 Dec 2026 16:09:37 GMT",
+      "title": "Why Did Amazon.com (AMZN) Cancel A $45 Million Film As AI Risks Rise? - Webull"
     },
     {
       "bp_hint": null,
@@ -124,8 +103,15 @@
       "bp_hint": null,
       "entity": "Oracle",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWHctOG9EWXdtZS1LVkYxSjJYMUhOcTlWYzlhZ1dtOV9Na3dJYkliSFZoUDJxX0JDLW9OSDc1cE1xM0pjbVVXM2FQSkhLMEltblUxY214UGU1SFAtck9qbWlNNkcxY25FT1M2NlFNYi16TXIzVWgyUVlLVmpYTGd3bFNpUVA1UFBW?oc=5",
-      "published": "Mon, 28 Dec 2026 09:54:42 GMT",
+      "published": "Mon, 28 Dec 2026 22:36:26 GMT",
       "title": "Big Tech Takes on Debt for AI as Default Insurance Hits Record Highs - 조선일보"
+    },
+    {
+      "bp_hint": null,
+      "entity": "Oracle",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdnp5UFFiTm5jdlhCVHpaVS1WZjc5STAwMEUwR0lYeEN6dHkyZFJNTE9zZmhVSUdMc2Q3aTBzaVU5YlNGcHVuUERKdGgtS1I4OXlyZW9hdzFINUpoTWVxWm5kLUhLN3pBRXk3Nm1RRGdSMHpuU2puTU40NWRjUzR1eHJiOEdoeWNwNjF6MFlFdHl2c0U?oc=5",
+      "published": "Tue, 29 Dec 2026 00:03:47 GMT",
+      "title": "Oracle Debt Protection Eases as AI Borrowing Grows - The Defiant"
     },
     {
       "bp_hint": null,
@@ -133,19 +119,12 @@
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaFdmbnBGc0QwUjhfZ3hVTVZDX2hwM2ZFQUxHZTFHSC1BMzhaaUp2NnRpQk93enpydFliSTM5aEhZei1JcHVzamh2d0haX1RNLUlQVTllR0hUeEROaVdGYzYydlVTNENwemR0T2NaOVExR0swMFk1bUJkZkhHX1BjM21vc0xBUnlUNTF1U1I4MWRJNEpSY3YyWmo5WTI?oc=5",
       "published": "Mon, 28 Dec 2026 00:14:48 GMT",
       "title": "Wall Street Is Paying Record Prices to Insure Nvidia and Oracle Debt - Coinpaper"
-    },
-    {
-      "bp_hint": null,
-      "entity": "Oracle",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdGFjaDJYeHdPUXV4Skk2X3hXeHRiNTJ0R3JiN0RTemdRUDhfT2dfa180cTlwcENzYkxGSUlISUFoYlB1M21sOTZwOWZhaUlLZ2s3VlJaNkU0bEZJZmpoMkNHMnVrNGVNNVY1eFZpVVdudnRuZjVVTlgtM2ZIYTkySE9iUm9mMy0wcVhFaFFOVmNocVN5dXhSVkt6OGtLemZTTzRya05Mb25zQQ?oc=5",
-      "published": "Mon, 28 Dec 2026 00:46:58 GMT",
-      "title": "Wall Street Is Paying Record Prices to Insure Nvidia and Oracle Debt - CryptoRank"
     }
   ],
-  "candidates_date": "2026-12-29",
+  "candidates_date": "2026-12-30",
   "entities": [
     {
-      "asof": "2026-12-28",
+      "asof": "2026-12-29",
       "basket": {
         "ORCL": 1.0
       },
@@ -202,13 +181,9 @@
         "ytd_high": 298.0,
         "ytd_low": 145.0
       },
-      "csi": 80.7,
-      "csi_5d": 87.8,
+      "csi": 83.8,
+      "csi_5d": 84.4,
       "csi_hist": [
-        [
-          "2025-12-15",
-          79.9
-        ],
         [
           "2025-12-16",
           81.5
@@ -1244,16 +1219,20 @@
         [
           "2026-12-28",
           80.7
+        ],
+        [
+          "2026-12-29",
+          83.8
         ]
       ],
-      "csi_prev": 78.7,
+      "csi_prev": 80.7,
       "key": "oracle",
       "name": "Oracle",
       "note": "AI 부채 공포의 대리지표. IG 지수 최대 비금융 발행사.",
       "type": "traded"
     },
     {
-      "asof": "2026-12-28",
+      "asof": "2026-12-29",
       "basket": {
         "NVDA": 1.0
       },
@@ -1294,13 +1273,9 @@
         "ytd_high": 139.0,
         "ytd_low": 42.0
       },
-      "csi": 95.0,
-      "csi_5d": 98.9,
+      "csi": 94.9,
+      "csi_5d": 97.6,
       "csi_hist": [
-        [
-          "2025-12-15",
-          29.1
-        ],
         [
           "2025-12-16",
           31.5
@@ -2336,16 +2311,20 @@
         [
           "2026-12-28",
           95.0
+        ],
+        [
+          "2026-12-29",
+          94.9
         ]
       ],
-      "csi_prev": 95.1,
+      "csi_prev": 95.0,
       "key": "nvidia",
       "name": "Nvidia",
       "note": "대차대조표가 아닌 벤더 파이낸싱·보증이 스프레드를 움직인다.",
       "type": "traded"
     },
     {
-      "asof": "2026-12-28",
+      "asof": "2026-12-29",
       "basket": {
         "CRWV": 0.6,
         "ORCL": 0.4
@@ -2383,13 +2362,9 @@
         "ytd_high": 1289.0,
         "ytd_low": 855.0
       },
-      "csi": 84.4,
-      "csi_5d": 92.5,
+      "csi": 85.5,
+      "csi_5d": 90.3,
       "csi_hist": [
-        [
-          "2025-12-15",
-          70.5
-        ],
         [
           "2025-12-16",
           71.7
@@ -3425,16 +3400,20 @@
         [
           "2026-12-28",
           84.4
+        ],
+        [
+          "2026-12-29",
+          85.5
         ]
       ],
-      "csi_prev": 83.7,
+      "csi_prev": 84.4,
       "key": "openai",
       "name": "OpenAI",
       "note": "단일종목 CDS 없음. 컴퓨트 파트너(CoreWeave·Oracle) 크레딧으로 전가 — 실측 CDS는 CoreWeave 값.",
       "type": "proxy"
     },
     {
-      "asof": "2026-12-28",
+      "asof": "2026-12-29",
       "basket": {
         "AMZN": 0.3,
         "GOOGL": 0.7
@@ -3456,13 +3435,9 @@
         "ytd_high": 80.0,
         "ytd_low": 67.0
       },
-      "csi": 61.2,
-      "csi_5d": 71.6,
+      "csi": 56.5,
+      "csi_5d": 67.2,
       "csi_hist": [
-        [
-          "2025-12-15",
-          26.7
-        ],
         [
           "2025-12-16",
           26.8
@@ -4498,25 +4473,25 @@
         [
           "2026-12-28",
           61.2
+        ],
+        [
+          "2026-12-29",
+          56.5
         ]
       ],
-      "csi_prev": 62.6,
+      "csi_prev": 61.2,
       "key": "anthropic",
       "name": "Anthropic",
       "note": "단일종목 CDS 없음. 리스 백스톱 제공자(Alphabet·Amazon) 크레딧으로 전가.",
       "type": "proxy"
     }
   ],
-  "generated_at": "2026-12-29T07:43:11+09:00",
+  "generated_at": "2026-12-30T07:43:15+09:00",
   "macro": {
-    "asof": "2026-12-24",
+    "asof": "2026-12-28",
     "bbb_oas_bp": 121.0,
-    "percentile_2y": 0.917,
+    "percentile_2y": 0.916,
     "series": [
-      [
-        "2025-12-30",
-        101.0
-      ],
       [
         "2025-12-31",
         101.0
@@ -5552,12 +5527,16 @@
       [
         "2026-12-24",
         121.0
+      ],
+      [
+        "2026-12-28",
+        121.0
       ]
     ]
   },
   "measured": [
     {
-      "age_days": 53,
+      "age_days": 54,
       "alert": false,
       "alert_bp": 300.0,
       "baselines": [
@@ -5647,7 +5626,7 @@
       "to_alert": 2.0
     },
     {
-      "age_days": 53,
+      "age_days": 54,
       "alert": false,
       "alert_bp": 1289.0,
       "baselines": [
