@@ -3,13 +3,6 @@
   "candidates": [
     {
       "bp_hint": null,
-      "entity": "Anthropic",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xVnRuNmNUdk9WZzVJOXhnNGQxZVV6aG1hMGhla1FBbHVZa0puNDl0ek5acDNwRXZwNUh2QTBnV0tHdXhqTEtMTnFJTkdDTDgxZjhyODhfZE5PVzF2ck4wQWVn?oc=5",
-      "published": "Sat, 26 Dec 2026 02:30:04 GMT",
-      "title": "Anthropic share price hits all-time high; South Korean investors net buy 345.9 billion won - 재경일보"
-    },
-    {
-      "bp_hint": null,
       "entity": "CoreWeave",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96QzBrQ2F3ajc3TnlGMEYzS2Yxb2FiT3I2MlJ2THJXalFaa3F1Ylg0NUVCZkNRdlJUVURUY2IyMEc0OEtIT3BzUjFsRkJZRjRyQUlFVTd1MzRlRE4wSW9tdTJCTG1kcy1PLU5acWt1ZEtWdm1DWWMtaHVR?oc=5",
       "published": "Sun, 27 Dec 2026 20:55:30 GMT",
@@ -31,6 +24,20 @@
     },
     {
       "bp_hint": null,
+      "entity": "CoreWeave",
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOWWw4X0Q1TXk4bl9FVXpMdEpDS2xsb0Rtc2hHLUJ1UWx4VUxvX3BYMUVMYjZIQmRNOTRreFhzMXQybHliRUxrNS1yWlF3TUpaLVVNQ3cxRnNucE51QTlHbm9ybTZXM09ZbDQ1X09WYjBkSHVmRTBmQUVpWFdQb21iTEFyQTdYWXVBbm9xa1ZXeV93eEtBRFRCZmhiN0JRMWtSNWxyZzZJRXp5c2hsRjNpUi1kSmxDcHFhNUVNdFZBQW5NUHVTT2ptODM2NlluQVRnNUF5MENYOGtPbTRia3pZUnF3RU55bW1pZGFGbHNWWVpLMHp6RU9RU3NHUllqc1RNaWdjem9HMmxmbzFLT2dSdlFHc0FrbVJaRWc?oc=5",
+      "published": "Fri, 01 Jan 2027 16:12:22 GMT",
+      "title": "“Big Short” Steve Eisman Warned CoreWeave Could Go Bankrupt—Brad Gerstner Just Called It “Too Cheap to Ignore” - The Globe and Mail"
+    },
+    {
+      "bp_hint": null,
+      "entity": "Nvidia",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iUURtbVI5UC1BSzVJYVVMRTJnMFZTbkJKZnJlN0o5RllEM3B4TkdPdmdxeGxueW5CUFktRGl3RlF5UjBINGg0SmNRUmlHUkJ0RVl1cXh5ZXVlNFVsNVpTS295b0NxSERkVjl1UXdpZlZJWDhPUzdZYk9Raw?oc=5",
+      "published": "Mon, 28 Dec 2026 06:09:47 GMT",
+      "title": "AI CDS premium — Debt-Fueled AI Boom Faces Record High Default Insurance Costs - The Korea Daily"
+    },
+    {
+      "bp_hint": null,
       "entity": "Nvidia",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR3RkdGl1UzRPZVNBRnBMa3NtczVaYlR3UUcwak8xbXlBeWMwNFJXVEFIVkhTUGcyaThVQXhCNHRYV1RLU1cxOXpkZm1JcTF6N2M1NVo5MG9TbkFXaFpjQ3dJWm5Scnk3bmFQT25oNUtSYXMyVmtjS3ZEUjQ2ZS1IOUFydzJmbzducUg3akttZUh3ci1URnpVU2FwNmZoQQ?oc=5",
       "published": "Mon, 28 Dec 2026 17:36:51 GMT",
@@ -39,16 +46,9 @@
     {
       "bp_hint": null,
       "entity": "Nvidia",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU0dxMzhkdllGVTYyRnZUZktSME9wdlhQZjRSZkVicjBzbWttZ0dna2lTZzRjT0h4cFJzeWJlU2FjamdmV25jLVVENFhrNGt6MVR3ZHdIYy1wTHhxVzhNZWg3dmdEZ2RrNDZzVVhmOUk4ODFUVGNhc0JGYmx0Sm4wcmk5eTc4TDhMWWNfbTBibV9QcE0?oc=5",
-      "published": "Sun, 27 Dec 2026 22:58:13 GMT",
-      "title": "Oracle, Meta, Nvidia CDS Hit Records as AI Hedging Jumps Sixfold - AI Weekly"
-    },
-    {
-      "bp_hint": null,
-      "entity": "Nvidia",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdGFjaDJYeHdPUXV4Skk2X3hXeHRiNTJ0R3JiN0RTemdRUDhfT2dfa180cTlwcENzYkxGSUlISUFoYlB1M21sOTZwOWZhaUlLZ2s3VlJaNkU0bEZJZmpoMkNHMnVrNGVNNVY1eFZpVVdudnRuZjVVTlgtM2ZIYTkySE9iUm9mMy0wcVhFaFFOVmNocVN5dXhSVkt6OGtLemZTTzRya05Mb25zQQ?oc=5",
-      "published": "Mon, 28 Dec 2026 00:46:58 GMT",
-      "title": "Wall Street Is Paying Record Prices to Insure Nvidia and Oracle Debt - CryptoRank"
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmWWV3QTBGMlJqT05VeUc1d0VUeFR0dG85VmJJTGQ5aF9JT2ZOSFU4UlB0VHpfd2t6TGtEZklNTVRVTkhVSkNnX3FybFNIWnVHMU9nZTlEd0RsSVdOSFFJdko0OGo?oc=5",
+      "published": "Sun, 27 Dec 2026 19:36:03 GMT",
+      "title": "AI Debt Concerns Shift Wall Street Funds... Growth Stocks Fall, Value Stocks Rise - 아시아경제"
     },
     {
       "bp_hint": null,
@@ -88,13 +88,6 @@
     {
       "bp_hint": null,
       "entity": "Oracle",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZFR3NkljSm1VSUVMeVc1LWE5MTdmMnRuTHVIVHBtWGZTMm16VG5aQ1hQVUFxdldya2g3d05JbXVUbHRpM0Z3LXYtS0JlMXlhOF90Y0h2VEI1SlRnd045SHhPSXRyMmdpSjZ3SW5ZUk9reHkwYlhmcDgwU1lucmxDUkROUW10UXNQRmFjZlhNOF9aNXh1VThGdXE2VllfRzFGZFVWSVBMUmY?oc=5",
-      "published": "Sun, 27 Dec 2026 22:58:13 GMT",
-      "title": "AI Debt Insurance Hits Record on Oracle, Meta, Nvidia Bonds as CDS Trading Grows 6x in 2026 - AI Weekly"
-    },
-    {
-      "bp_hint": null,
-      "entity": "Oracle",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWHctOG9EWXdtZS1LVkYxSjJYMUhOcTlWYzlhZ1dtOV9Na3dJYkliSFZoUDJxX0JDLW9OSDc1cE1xM0pjbVVXM2FQSkhLMEltblUxY214UGU1SFAtck9qbWlNNkcxY25FT1M2NlFNYi16TXIzVWgyUVlLVmpYTGd3bFNpUVA1UFBW?oc=5",
       "published": "Mon, 28 Dec 2026 22:36:26 GMT",
       "title": "Big Tech Takes on Debt for AI as Default Insurance Hits Record Highs - 조선일보"
@@ -116,12 +109,19 @@
     {
       "bp_hint": null,
       "entity": "Oracle",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU0dxMzhkdllGVTYyRnZUZktSME9wdlhQZjRSZkVicjBzbWttZ0dna2lTZzRjT0h4cFJzeWJlU2FjamdmV25jLVVENFhrNGt6MVR3ZHdIYy1wTHhxVzhNZWg3dmdEZ2RrNDZzVVhmOUk4ODFUVGNhc0JGYmx0Sm4wcmk5eTc4TDhMWWNfbTBibV9QcE0?oc=5",
+      "published": "Sun, 27 Dec 2026 22:58:13 GMT",
+      "title": "Oracle, Meta, Nvidia CDS Hit Records as AI Hedging Jumps Sixfold - AI Weekly"
+    },
+    {
+      "bp_hint": null,
+      "entity": "Oracle",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaFdmbnBGc0QwUjhfZ3hVTVZDX2hwM2ZFQUxHZTFHSC1BMzhaaUp2NnRpQk93enpydFliSTM5aEhZei1JcHVzamh2d0haX1RNLUlQVTllR0hUeEROaVdGYzYydlVTNENwemR0T2NaOVExR0swMFk1bUJkZkhHX1BjM21vc0xBUnlUNTF1U1I4MWRJNEpSY3YyWmo5WTI?oc=5",
       "published": "Mon, 28 Dec 2026 00:14:48 GMT",
       "title": "Wall Street Is Paying Record Prices to Insure Nvidia and Oracle Debt - Coinpaper"
     }
   ],
-  "candidates_date": "2027-01-01",
+  "candidates_date": "2027-01-02",
   "entities": [
     {
       "asof": "2026-12-31",
@@ -4486,7 +4486,7 @@
       "type": "proxy"
     }
   ],
-  "generated_at": "2027-01-01T12:10:01+09:00",
+  "generated_at": "2027-01-02T07:42:59+09:00",
   "macro": {
     "asof": "2026-12-30",
     "bbb_oas_bp": 121.0,
@@ -5536,7 +5536,7 @@
   },
   "measured": [
     {
-      "age_days": 56,
+      "age_days": 57,
       "alert": false,
       "alert_bp": 300.0,
       "baselines": [
@@ -5626,7 +5626,7 @@
       "to_alert": 2.0
     },
     {
-      "age_days": 56,
+      "age_days": 57,
       "alert": false,
       "alert_bp": 1289.0,
       "baselines": [
